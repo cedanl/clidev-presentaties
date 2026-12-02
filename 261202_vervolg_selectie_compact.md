@@ -127,7 +127,7 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
 
 # Van MVP naar volwaardige evaluatietool
 
-<p class="np-subtitle">Starten met een kick-off eind november; dan de tool inhoudelijk compleet maken.</p>
+<p class="np-subtitle">Starten met een kick-off begin maart; dan de tool inhoudelijk compleet maken.</p>
 
 <div class="np-grid-2" style="margin-top: 0.3rem;">
 <div style="font-size: 0.88rem; line-height: 1.6;">
@@ -196,7 +196,7 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
 
 # Doorontwikkeling op maat
 
-<p class="np-subtitle">Een flexibel derde deel — het draait pas in het najaar van 2027.</p>
+<p class="np-subtitle">Een flexibel derde deel — het draait pas begin 2028.</p>
 
 <div class="np-grid-2" style="margin-top: 0.3rem;">
 <div style="font-size: 0.9rem; line-height: 1.7;">
@@ -239,7 +239,7 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
 
 <div class="fill">
 
-<p class="eyebrow">Planning · nov 2026 – 2030</p>
+<p class="eyebrow">Planning · mrt 2027 – 2030</p>
 
 # Drie werkpakketten, dan borgen
 
@@ -247,17 +247,17 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
 
 <div class="np-grid-3" style="margin-top: 0.4rem; align-items: start;">
   <div class="np-card accent-blue">
-    <span class="np-badge blue">WP1 · nov '26 – feb '27</span>
+    <span class="np-badge blue">WP1 · mrt – jun '27</span>
     <h3 style="margin-top: 0.5rem;">Resultaten + kick-off</h3>
     <p class="muted" style="font-size: 0.82rem; margin: 0.3rem 0 0; line-height: 1.5;">Opschalingsworkshop, verbetering MVP en integratie van <strong>vakresultaten</strong> en vooropleidingscijfers.</p>
   </div>
   <div class="np-card accent-green">
-    <span class="np-badge green">WP2 · mrt – jun '27</span>
+    <span class="np-badge green">WP2 · sep – dec '27</span>
     <h3 style="margin-top: 0.5rem;">Kandidatenpool &amp; fairness</h3>
     <p class="muted" style="font-size: 0.82rem; margin: 0.3rem 0 0; line-height: 1.5;">Data van álle deelnemers aan de selectie, met als doel inzicht in <strong>diversiteit en fairness</strong>.</p>
   </div>
   <div class="np-card accent-orange">
-    <span class="np-badge orange">WP3 · sep – dec '27</span>
+    <span class="np-badge orange">WP3 · jan – apr '28</span>
     <h3 style="margin-top: 0.5rem;">Doorontwikkeling op maat</h3>
     <p class="muted" style="font-size: 0.82rem; margin: 0.3rem 0 0; line-height: 1.5;">Uitbreiding van WP1 en WP2 naar behoefte, met weging als kandidaat-onderwerp. <strong>Scope aanpasbaar</strong> i.o.m. het NKO.</p>
   </div>
@@ -287,10 +287,10 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
 
 | Onderdeel | Periode | Bedrag |
 |-----------|---------|-------:|
-| **WP1** — Resultaten + kick-off | nov '26 – feb '27 | € 50.000 |
-| **WP2** — Kandidatenpool & fairness | mrt – jun '27 | € 50.000 |
-| **WP3** — Doorontwikkeling op maat | sep – dec '27 | € 50.000 |
-| **Werkpakketten samen** | 2026 – 2027 | **€ 150.000** |
+| **WP1** — Resultaten + kick-off | mrt – jun '27 | € 50.000 |
+| **WP2** — Kandidatenpool & fairness | sep – dec '27 | € 50.000 |
+| **WP3** — Doorontwikkeling op maat | jan – apr '28 | € 50.000 |
+| **Werkpakketten samen** | 2027 – 2028 | **€ 150.000** |
 
 </div>
 <div>
@@ -375,7 +375,7 @@ Compacte variant: één slide per deel. Er is ook een uitgebreide versie
   </div>
   <div style="display: flex; align-items: flex-start; gap: 0.9rem;">
     <span class="np-num" style="background: var(--np-dark-blue);">4</span>
-    <div><strong style="color: var(--np-blue);">Kick-off opschalingsworkshop (nov 2026)</strong><br/><span class="muted" style="font-size: 0.84rem;">MVP delen en werkpakket 1 starten.</span></div>
+    <div><strong style="color: var(--np-blue);">Kick-off opschalingsworkshop (maart 2027)</strong><br/><span class="muted" style="font-size: 0.84rem;">MVP delen en werkpakket 1 starten.</span></div>
   </div>
 </div>
 
