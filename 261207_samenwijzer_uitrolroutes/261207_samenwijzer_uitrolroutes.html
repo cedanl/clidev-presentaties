@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SamenWijzer: Technische Implementatie</title>
-<meta name="cedapress-bron" content="sha256:8203ddf70b92ec50">
+<meta name="cedapress-bron" content="sha256:31db8dc8c9cf2d16">
 <meta name="cedapress-fancy" content="B">
 <!--
   cedapress HTML-frame (overgenomen uit clanna-frame v2: delen-navigatie, datacomponenten, GSAP-animaties) —
@@ -634,13 +634,25 @@ Notities: ref-b-tegel. Bron: notitie (intro); verslag 1-12 (OER's aangeleverd, k
   </div>
 </section>
 
+<!-- ========== 3. VERVOLG FASE 2 ==========
+Notities: Referentiepatroon ref-b-tegel (illustratie afstudeerhoed). Potentieel vervolg, nog geen besluit. Bron: stuurgroeppagina (hoofdfase 2 = Voortgangsmonitor: koppeling met summatieve studiedata uit het SIS en een catalogus met hulpmiddelen (bijles/coaching); doel: student en SLB'er inzicht en advies over leermogelijkheden inclusief passende hulp; tussenfases in inventarisatie met informatiemanagers en privacy officers); verslag 1-12 (vervolgfases met summatieve en formatieve studentdata vragen een andere hosting; haalbaarheid formatieve fase hangt af van datakwaliteit). Afgeleid: 'zoals behaalde resultaten' als voorbeeld van summatieve data. Het prototype in cedanl/samenwijzer laat dit al zien op synthetische data (voortgang per kerntaak en werkproces, risicosignalering).
+-->
+<section class="slide s-lgroen ref-b" data-deel="Vertrekpunt">
+  <div class="body">
+    <div class="split ref-tekst rechts">
+      <div class="ref-lopend"><h2><span class="licht">Een mogelijk vervolg:</span> de voortgangsmonitor</h2><p>Een mogelijke volgende fase is de voortgangsmonitor. SamenWijzer koppelt dan summatieve studiedata uit het studentinformatiesysteem, zoals behaalde resultaten, aan een overzicht van hulp zoals bijles en coaching. Student en studieloopbaanbegeleider zien zo waar de student staat en welke ondersteuning past.</p><p>Welke gegevens precies meedoen, inventariseren we met de instellingen. Het gaat dan wel om persoonsgegevens, en dat vraagt een andere technische plek dan nu.</p></div><div class="ref-tegel geel"><img src="npuls/illustraties/afstudeerhoed.svg" alt=""></div>
+    </div>
+  </div>
+</section>
+
 <!-- ========== 3. PROTOTYPE ==========
 Notities: ref-b-tegel. Bewust niet specifiek. Achtergrond voor vragen: draait nu op Fly.io via een persoonlijk account, achter één gedeeld wachtwoord, met Claude via de directe Anthropic-API (verwerking VS/wereldwijd). Bron: notitie §01.
 -->
 <section class="slide s-lblauw ref-b" data-deel="Vertrekpunt">
+  <div class="deco bogen"></div>
   <div class="body">
-    <div class="split ref-tekst rechts">
-      <div class="ref-lopend"><h2><span class="licht">Een werkend prototype,</span> nog geen dienst</h2><p>De Gids werkt en laat goed zien wat er kan. Hij draait nu als proefopstelling, ingericht om snel te bouwen en te laten zien.</p><p>Voor gebruik door instellingen is meer nodig: veilig beheer door een organisatie, inloggen met een eigen account, en verantwoorde verwerking door een taalmodel binnen Europa. Daarom kiezen we nu een vaste plek.</p></div><div class="ref-tegel groen"><img src="npuls/illustraties/laptop-dashboard.svg" alt=""></div>
+    <div class="split ref-tekst">
+      <div class="ref-tegel groen"><img src="npuls/illustraties/laptop-dashboard.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Een werkend prototype,</span> nog geen dienst</h2><p>De Gids werkt en laat goed zien wat er kan. Hij draait nu als proefopstelling, ingericht om snel te bouwen en te laten zien.</p><p>Voor gebruik door instellingen is meer nodig: veilig beheer door een organisatie, inloggen met een eigen account, en verantwoorde verwerking door een taalmodel binnen Europa. Daarom kiezen we nu een vaste plek.</p></div>
     </div>
   </div>
 </section>
