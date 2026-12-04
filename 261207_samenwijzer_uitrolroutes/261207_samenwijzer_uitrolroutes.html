@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SamenWijzer: Technische Implementatie</title>
-<meta name="cedapress-bron" content="sha256:fcb75837f6e9e8e5">
+<meta name="cedapress-bron" content="sha256:e761ab737723982c">
 <meta name="cedapress-fancy" content="B">
 <!--
   cedapress HTML-frame (overgenomen uit clanna-frame v2: delen-navigatie, datacomponenten, GSAP-animaties) —
@@ -631,36 +631,36 @@ Notities: ref-b-tegel. Bron: notitie (intro); verslag 1-12 (OER's aangeleverd, k
   <div class="deco bogen"></div>
   <div class="body">
     <div class="split ref-tekst">
-      <div class="ref-tegel lroze"><img src="npuls/illustraties/boeken.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">De Digitale Gids beantwoordt vragen over</span> de eigen OER</h2><p>De Digitale Gids is de eerste stap van SamenWijzer. Studenten en begeleiders stellen in gewone taal vragen over hun eigen onderwijs- en examenregeling (OER). De Gids zoekt het antwoord in de OER, het kwalificatiedossier en andere documenten van de instelling.</p><p>De OER's zijn aangeleverd door de instellingen; de kwalificatiedossiers komen openbaar van SBB. Na de kerstvakantie testen studieloopbaanbegeleiders de Gids.</p></div>
+      <div class="ref-tegel lroze"><img src="npuls/illustraties/boeken.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">De Digitale Gids beantwoordt vragen over</span> de eigen OER</h2><p>De Digitale Gids is de eerste stap van SamenWijzer. Studenten en begeleiders stellen in gewone taal vragen over hun eigen onderwijs- en examenregeling (OER). De Gids baseert het antwoord op de OER, het kwalificatiedossier en andere documenten van de instelling.</p><p>De instellingen hebben de OER's aangeleverd; de kwalificatiedossiers zijn openbaar beschikbaar via SBB. Na de kerstvakantie testen studieloopbaanbegeleiders de Gids.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 3. VERVOLG FASE 2 ==========
-Notities: Referentiepatroon ref-b-tegel (illustratie afstudeerhoed). Potentieel vervolg, nog geen besluit. Bron: stuurgroeppagina (hoofdfase 2 = Voortgangsmonitor: koppeling met summatieve studiedata uit het SIS en een catalogus met hulpmiddelen (bijles/coaching); doel: student en SLB'er inzicht en advies over leermogelijkheden inclusief passende hulp; tussenfases in inventarisatie met informatiemanagers en privacy officers); verslag 1-12 (vervolgfases met summatieve en formatieve studentdata vragen een andere hosting; haalbaarheid formatieve fase hangt af van datakwaliteit). Afgeleid: 'zoals behaalde resultaten' als voorbeeld van summatieve data. Het prototype in cedanl/samenwijzer laat dit al zien op synthetische data (voortgang per kerntaak en werkproces, risicosignalering).
+<!-- ========== 3. VERVOLG VOORTGANGSMONITOR ==========
+Notities: ref-b-tegel. Potentieel vervolg, nog geen besluit. Bron: stuurgroeppagina (hoofdfase 2 = Voortgangsmonitor: summatieve studiedata uit het SIS en een catalogus met hulpmiddelen (bijles/coaching)); verslag 1-12 (vervolgfases met studentdata vragen een andere hosting). Afgeleid: 'zoals behaalde resultaten'.
 -->
 <section class="slide s-lgroen ref-b" data-deel="Vertrekpunt">
   <div class="body">
     <div class="split ref-tekst rechts">
-      <div class="ref-lopend"><h2><span class="licht">Een mogelijk vervolg:</span> de voortgangsmonitor</h2><p>Een mogelijke volgende fase is de voortgangsmonitor. SamenWijzer koppelt dan summatieve studiedata uit het studentinformatiesysteem, zoals behaalde resultaten, aan een overzicht van hulp zoals bijles en coaching. Student en studieloopbaanbegeleider zien zo waar de student staat en welke ondersteuning past.</p><p>Welke gegevens hiervoor precies nodig zijn en hoe deze kunnen worden gekoppeld, inventariseren we met de instellingen. Het gaat dan sowieso om persoonsgegevens, en dat vraagt een andere vorm van borging dan nu.</p></div><div class="ref-tegel geel"><img src="npuls/illustraties/afstudeerhoed.svg" alt=""></div>
+      <div class="ref-lopend"><h2><span class="licht">Een mogelijk vervolg:</span> de voortgangsmonitor</h2><p>Een mogelijke volgende fase is de voortgangsmonitor. Daarin koppelt SamenWijzer summatieve studiedata uit het studentinformatiesysteem, zoals behaalde resultaten, aan het aanbod van ondersteuning, zoals bijles en coaching. Zo zien student en studieloopbaanbegeleider waar de student staat en welke ondersteuning past.</p><p>Welke gegevens hiervoor precies nodig zijn en hoe deze kunnen worden gekoppeld, inventariseren we met de instellingen. Het gaat dan sowieso om persoonsgegevens, en dat vraagt een andere vorm van borging dan nu.</p></div><div class="ref-tegel geel"><img src="npuls/illustraties/afstudeerhoed.svg" alt=""></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 3. PROTOTYPE ==========
+<!-- ========== 4. PROTOTYPE ==========
 Notities: ref-b-tegel. Bewust niet specifiek. Achtergrond voor vragen: draait nu op Fly.io via een persoonlijk account, achter één gedeeld wachtwoord, met Claude via de directe Anthropic-API (verwerking VS/wereldwijd). Bron: notitie §01.
 -->
 <section class="slide s-lblauw ref-b" data-deel="Vertrekpunt">
   <div class="deco bogen"></div>
   <div class="body">
     <div class="split ref-tekst">
-      <div class="ref-tegel groen"><img src="npuls/illustraties/laptop-dashboard.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Een werkend prototype,</span> nog geen dienst</h2><p>De Gids werkt en laat goed zien wat er kan. Hij draait nu als proefopstelling, ingericht om snel te bouwen en te laten zien.</p><p>Voor gebruik door instellingen is meer nodig: veilig beheer door een organisatie, inloggen met een eigen account, en verantwoorde verwerking door een taalmodel binnen Europa. Daarom kiezen we nu een vaste plek.</p></div>
+      <div class="ref-tegel groen"><img src="npuls/illustraties/laptop-dashboard.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Een werkend prototype,</span> nog geen dienst</h2><p>De Digitale Gids werkt en laat zien wat mogelijk is. Hij draait nu als proefopstelling, ingericht om snel te ontwikkelen en te demonstreren.</p><p>Voor gebruik door instellingen is meer nodig: veilig beheer door een organisatie, inloggen met een eigen account en verantwoorde verwerking door een taalmodel binnen Europa. Daarom kiezen we nu een vaste plek.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 4. DRIE ROUTES ==========
-Notities: ref-a-opties met kaarten uit referentie C (gekleurde bovenrand, pil). De routes zijn gebaseerd op de scenario's A/B/C uit de notitie van Ed, maar anders ingedeeld (zie bijlage). Bron: verslag 1-12 (besluiten), toelichting Corneel.
+<!-- ========== 5. DRIE ROUTES ==========
+Notities: ref-a-opties met kaarten uit referentie C. Routes gebaseerd op de scenario's A/B/C uit de notitie van Ed, anders ingedeeld. Bron: verslag 1-12 (besluiten), toelichting Corneel.
 -->
 <section class="slide s-wit ref-b" data-deel="Vertrekpunt">
   <div class="slide-head"><h2><span class="licht">Drie routes, elk met</span> een eigen rol</h2></div>
@@ -670,7 +670,7 @@ Notities: ref-a-opties met kaarten uit referentie C (gekleurde bovenrand, pil). 
         <span class="nummer">1</span>
         <h3>Proeftuin bij SURF</h3>
         <span class="pill groen">Komende periode live</span>
-        <p>Voor demo, testen en doorontwikkeling. Zonder persoonsgegevens.</p>
+        <p>Voor demonstratie, testen en doorontwikkeling. Zonder persoonsgegevens.</p>
       </div>
       <div class="card ref-kaart ref-rand ref-rand-blauw">
         <span class="nummer">2</span>
@@ -682,92 +682,131 @@ Notities: ref-a-opties met kaarten uit referentie C (gekleurde bovenrand, pil). 
         <span class="nummer">3</span>
         <h3>Via EduGenAI</h3>
         <span class="pill oranje">We starten een verkenning</span>
-        <p>We verkennen of SamenWijzer later in de AI-dienst van SURF kan landen.</p>
+        <p>Of SamenWijzer op termijn binnen de AI-dienst van SURF kan landen.</p>
       </div>
     </div>
     <p class="ref-noot"><i class="fa-solid fa-arrow-right"></i>&nbsp; Wie wat doet per route: zie de bijlage.</p>
   </div>
 </section>
 
-<!-- ========== 5. SCHEIDER PROEFTUIN ==========
+<!-- ========== 6. SCHEIDER ROUTE 1 ==========
 Notities: ref-b-scheider.
 -->
-<section class="slide s-lroze lay-sectie ref-scheider" data-deel="Proeftuin">
+<section class="slide s-lroze lay-sectie ref-scheider" data-deel="Route 1">
   <div class="body">
     <p class="nr">Route 1 · komende periode live</p>
-    <h1><span class="licht">Straks: een</span> proeftuin <span class="licht">bij SURF</span></h1>
+    <h1><span class="licht">Een</span> proeftuin <span class="licht">bij SURF</span></h1>
   </div>
 </section>
 
-<!-- ========== 6. ROUTE 1 ==========
-Notities: ref-b-tegel. Bron: verslag 1-12 (besluit: hosting bij SURF (SDP) met login via de instelling (verslag noemt SRAM; Corneel: SURF Access), naar het model van de Open Onderwijsdata-chat; eigen API-keys via de SURF Azure-omgeving; Claude via Foundry draait nog niet binnen Europa, OpenAI via Microsoft wel; AI Hub-modellen eerst goed testen). Financiering Npuls (CEDA) en Kubernetes op SDP: toelichting Corneel.
+<!-- ========== 7. ROUTE 1 ==========
+Notities: ref-b-tegel. Bron: verslag 1-12 (besluit: hosting bij SURF (SDP) met login via de instelling (verslag noemt SRAM; Corneel: SURF Access), naar het model van de Open Onderwijsdata-chat; eigen API-keys via de SURF Azure-omgeving; Claude via Foundry nog niet binnen Europa, OpenAI via Microsoft wel; AI Hub-modellen eerst goed testen). Financiering en Kubernetes: toelichting Corneel.
 -->
-<section class="slide s-wit ref-b" data-deel="Proeftuin">
+<section class="slide s-wit ref-b" data-deel="Route 1">
   <div class="deco bogen"></div>
   <div class="body">
     <div class="split ref-tekst">
-      <div class="ref-tegel groen"><img src="npuls/illustraties/servers.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Route 1 draait</span> binnen Europa <span class="licht">bij SURF</span></h2><p>De Gids komt als container op het SURF Developer Platform, waar hij in Kubernetes draait. Gebruikers loggen in via hun instelling (SURF Access). De proeftuin wordt gefinancierd door Npuls (CEDA).</p><p>Het taalmodel spreken we aan via de Microsoft-omgeving van SURF: OpenAI-modellen, net als EduGenAI. Daarnaast testen we de komende maanden open modellen via de SURF AI Hub. Alles blijft binnen Europa.</p></div>
+      <div class="ref-tegel groen"><img src="npuls/illustraties/servers.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Route 1 draait</span> binnen Europa <span class="licht">bij SURF</span></h2><p>De Digitale Gids draait als container op het SURF Developer Platform (Kubernetes). Gebruikers loggen in via hun instelling met SURF Access. Npuls (CEDA) financiert de proeftuin.</p><p>Voor het taalmodel gebruiken we de Microsoft-omgeving van SURF, met OpenAI-modellen, net als EduGenAI. Daarnaast testen we de komende maanden open modellen via de AI Hub van SURF. Alle verwerking blijft binnen Europa.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 7. GRENZEN PROEFTUIN ==========
-Notities: ref-b-tegel. Bron: toelichting Corneel; verslag 1-12 (optie A niet geschikt voor de volgende fases met privacygevoelige studentdata; studentlogins met opleiding en niveau leveren al snel herleidbare data op; verwerkersovereenkomst kan SURF op korte termijn niet regelen); stuurgroeppagina (fase 2 = voortgangsmonitor met summatieve studiedata uit het SIS).
+<!-- ========== 8. GEEN PRODUCTIE ==========
+Notities: ref-b-tegel. Bron: toelichting Corneel; verslag 1-12 (optie A niet geschikt voor de volgende fases met privacygevoelige studentdata; studentlogins met opleiding en niveau al snel herleidbaar); stuurgroeppagina (fase 2 = voortgangsmonitor met summatieve studiedata uit het SIS).
 -->
-<section class="slide s-lgeel ref-b" data-deel="Proeftuin">
+<section class="slide s-lgeel ref-b" data-deel="Route 1">
   <div class="body">
     <div class="split ref-tekst rechts">
-      <div class="ref-lopend"><h2><span class="licht">De proeftuin is</span> geen productie-omgeving</h2><p>In de proeftuin horen geen persoonsgegevens. Gebruikers krijgen bij het inloggen een melding dat ze geen persoonsgegevens mogen delen. Gegevens van gebruikers slaan we niet op; gesprekken hooguit geanonimiseerd.</p><p>Daarmee is de proeftuin geschikt voor demo, testen en doorontwikkeling. Hij is niet bedoeld voor fase 2 van SamenWijzer, met studiedata uit het studentinformatiesysteem, en niet voor grootschalig gebruik.</p></div><div class="ref-tegel blauw"><img src="npuls/illustraties/scan-vergrootglas.svg" alt=""></div>
+      <div class="ref-lopend"><h2><span class="licht">De proeftuin is</span> geen productie-omgeving</h2><p>In de proeftuin worden geen persoonsgegevens verwerkt. Bij het inloggen krijgen gebruikers een melding dat ze geen persoonsgegevens mogen delen. Gebruikersgegevens slaan we niet op; gesprekken hooguit geanonimiseerd.</p><p>De proeftuin is daarmee geschikt voor demonstratie, testen en doorontwikkeling. Hij is niet bedoeld voor de voortgangsmonitor met studiedata uit het studentinformatiesysteem, en niet voor grootschalig gebruik.</p></div><div class="ref-tegel blauw"><img src="npuls/illustraties/scan-vergrootglas.svg" alt=""></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 8. SCHEIDER INSTELLINGEN ==========
+<!-- ========== 9. SCHEIDER ROUTE 2 ==========
 Notities: ref-b-scheider.
 -->
-<section class="slide s-lroze lay-sectie ref-scheider" data-deel="Instellingen">
+<section class="slide s-lroze lay-sectie ref-scheider" data-deel="Route 2">
   <div class="body">
-    <p class="nr">Route 2 als standaard · route 3 als verkenning</p>
-    <h1><span class="licht">Straks: SamenWijzer</span> bij de instelling</h1>
+    <p class="nr">Route 2 · komende periode ontwerpen</p>
+    <h1><span class="licht">De instelling draait</span> SamenWijzer</h1>
   </div>
 </section>
 
-<!-- ========== 9. ROUTE 2 ==========
-Notities: ref-b-tegel. Komt overeen met scenario C uit de notitie (eigen container). Bron: toelichting Corneel; notitie §02 C en §05 (pakket leverbaar maken: registry, installatiehandleiding, inlaadhulpmiddel, versie- en patchbeleid, supportafspraak); verslag 1-12.
+<!-- ========== 10. ROUTE 2 ==========
+Notities: ref-b-tegel. Komt overeen met scenario C uit de notitie (eigen container). Bron: toelichting Corneel; notitie §02 C en §05; verslag 1-12.
 -->
-<section class="slide s-wit ref-b" data-deel="Instellingen">
+<section class="slide s-lgeel ref-b" data-deel="Route 2">
   <div class="deco bogen"></div>
   <div class="body">
     <div class="split ref-tekst">
-      <div class="ref-tegel oranje"><img src="npuls/illustraties/schoolgebouw.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Route 2: de data blijft</span> binnen de instelling</h2><p>Zodra persoonsgegevens meedoen, draait SamenWijzer binnen de instelling, net als de Uitnodigingsregel. Dat is de standaardroute.</p><p>CEDA levert de container, instructies en technische handleidingen. De instelling draait hem in de eigen IT-omgeving, met een verbinding met de AI Hub van SURF AI of met een eigen taalmodel. Binnen de Datacoalitie verkennen we met instellingen wat er nog meer nodig is voor adoptie.</p><p><span class="ref-noot"><i class="fa-solid fa-arrow-right"></i>&nbsp; Wat route 2 vraagt van de instelling: zie de bijlage.</span></p></div>
+      <div class="ref-tegel oranje"><img src="npuls/illustraties/schoolgebouw.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Route 2: de data blijft</span> binnen de instelling</h2><p>Zodra persoonsgegevens meedoen, draait SamenWijzer binnen de instelling, net als de Uitnodigingsregel. Dat wordt de standaardroute.</p><p>CEDA levert de container, instructies en technische handleidingen. De instelling beheert SamenWijzer in de eigen IT-omgeving, met een verbinding naar de AI Hub van SURF AI of naar een eigen taalmodel. Binnen de Datacoalitie verkennen we met de instellingen wat er verder nodig is voor adoptie.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 10. ROUTE 3 ==========
-Notities: ref-b-tegel. Bron: verslag 1-12 (logica van SamenWijzer als add-on, MCP en persona, in EduGenAI; verwerkersovereenkomst dan al geregeld; MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1-4 goed werkt; verkennen in het komende halfjaar); toelichting Corneel (tenant per instelling vanaf september 2027; afhankelijk van doorontwikkeling en prioritering EduGenAI).
+<!-- ========== 11. WAT ROUTE 2 VRAAGT ==========
+Notities: ref-a-kaarten-g4. Bron: notitie §04 en §05; toelichting Corneel (koppelen met lokale data, minimalisatie, SURF Access).
 -->
-<section class="slide s-lgroen ref-b" data-deel="Instellingen">
+<section class="slide s-wit ref-b" data-deel="Route 2">
+  <div class="slide-head"><h2><span class="licht">Wat route 2 vraagt</span> van de instelling</h2></div>
+  <div class="body">
+    <div class="grid g4">
+      <div class="card lblauw"><div class="ico blauw"><i class="fa-solid fa-server"></i></div><h3>IT-capaciteit</h3><p>De container veilig draaien, updates vanuit CEDA verwerken en koppelen met lokale data.</p></div>
+      <div class="card lgroen"><div class="ico groen"><i class="fa-solid fa-key"></i></div><h3>Taalmodel</h3><p>Verbinding met de AI Hub of met een taalmodel naar eigen keuze.</p></div>
+      <div class="card loranje"><div class="ico oranje"><i class="fa-solid fa-shield-halved"></i></div><h3>Privacy</h3><p>Vanaf de voortgangsmonitor: minimalisatie van data en waar nodig een DPIA.</p></div>
+      <div class="card lgeel"><div class="ico geel"><i class="fa-solid fa-right-to-bracket"></i></div><h3>Inloggen</h3><p>Koppeling met de accounts van de instelling, bijvoorbeeld Microsoft Entra ID of SURF Access.</p></div>
+    </div>
+    <p class="ref-noot"><i class="fa-solid fa-arrow-right"></i>&nbsp; Wie wat doet per route: zie de bijlage.</p>
+  </div>
+  <div class="deco bogen"></div>
+</section>
+
+<!-- ========== 12. SCHEIDER ROUTE 3 ==========
+Notities: ref-b-scheider.
+-->
+<section class="slide s-lroze lay-sectie ref-scheider" data-deel="Route 3">
+  <div class="body">
+    <p class="nr">Route 3 · we starten een verkenning</p>
+    <h1><span class="licht">Verkenning met</span> EduGenAI</h1>
+  </div>
+</section>
+
+<!-- ========== 13. ROUTE 3 ==========
+Notities: ref-b-tegel. Bron: verslag 1-12 (add-on in EduGenAI; verwerkersovereenkomst dan al geregeld; verkennen in het komende halfjaar); toelichting Corneel (omgeving per instelling vanaf september 2027; afhankelijk van doorontwikkeling en prioritering EduGenAI).
+-->
+<section class="slide s-lgroen ref-b" data-deel="Route 3">
   <div class="body">
     <div class="split ref-tekst rechts">
-      <div class="ref-lopend"><h2><span class="licht">Route 3: EduGenAI is</span> een verkenning</h2><p>EduGenAI, de AI-dienst van SURF, krijgt vanaf september 2027 een eigen omgeving per instelling. SamenWijzer zou daarin kunnen landen als uitbreiding. De verwerkersovereenkomst is dan al geregeld.</p><p><strong>Dit is nu nog niet mogelijk.</strong> Het hangt af van de doorontwikkeling en prioriteiten van EduGenAI. Het komend halfjaar starten we een verkenning naar wat er met SURF AI mogelijk is, en op welke termijn.</p></div><div class="ref-tegel wit"><img src="npuls/illustraties/verrekijker.svg" alt=""></div>
+      <div class="ref-lopend"><h2><span class="licht">Route 3: SamenWijzer</span> binnen EduGenAI</h2><p>EduGenAI, de AI-dienst van SURF, biedt vanaf september 2027 een eigen omgeving per instelling. SamenWijzer zou daarin als uitbreiding kunnen landen; de verwerkersovereenkomst is dan al geregeld.</p><p><strong>Dit is op dit moment nog niet mogelijk.</strong> Het hangt af van de doorontwikkeling en prioritering van EduGenAI. In het komende halfjaar verkennen we wat er met SURF AI mogelijk is, en op welke termijn.</p></div><div class="ref-tegel wit"><img src="npuls/illustraties/verrekijker.svg" alt=""></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 11. VERVOLG ==========
-Notities: ref-c-genummerd. Bron: verslag 1-12 (actiepunten: verhuizing naar SDP inplannen in de komende sprints; EduGenAI verkennen in het komende halfjaar; AI Hub eerst goede tests; SLB'ers testen na de kerstvakantie); toelichting Corneel.
+<!-- ========== 14. WAT WE VERKENNEN ==========
+Notities: ref-b-tegel. Bron: toelichting Corneel (MCP voor koppelen van data en persona voor interactie met de student worden verkend in route 3); verslag 1-12 (MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1 tot 4 goed genoeg werkt). Uitleg van MCP is algemene kennis.
 -->
-<section class="slide s-lblauw ref-b" data-deel="Instellingen">
+<section class="slide s-wit ref-b" data-deel="Route 3">
+  <div class="deco bogen"></div>
+  <div class="body">
+    <div class="split ref-tekst">
+      <div class="ref-tegel blauw"><img src="npuls/illustraties/netwerk-blokken.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Wat we in route 3</span> verkennen</h2><p>In route 3 verkennen we twee technische mogelijkheden binnen EduGenAI.</p><p><strong>Data koppelen via Model Context Protocol (MCP).</strong> Een open standaard waarmee het taalmodel gegevens uit andere systemen kan raadplegen, zoals de OER of studiedata. EduGenAI staat dit nu nog niet toe.</p><p><strong>Een persona voor de student.</strong> Een vaste instructie die bepaalt hoe de assistent met de student communiceert, afgestemd op het taalniveau van de student (niveau 1 tot 4).</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 15. PLANNING ==========
+Notities: ref-c-genummerd. Bron: verslag 1-12 (actiepunten); toelichting Corneel.
+-->
+<section class="slide s-lblauw ref-b" data-deel="Planning">
   <div class="slide-head"><h2><span class="licht">Wat we</span> het komende halfjaar <span class="licht">doen</span></h2></div>
   <div class="body">
     <div class="steps kol">
       <div class="step"><span class="num" style="background:var(--npuls-groen);color:var(--npuls-zwart)">1</span>
-        <div><div class="step-t">Proeftuin live</div><p>De Gids naar het SURF Developer Platform, testen met studieloopbaanbegeleiders, OpenAI via SURF en de AI Hub vergelijken.</p></div></div>
+        <div><div class="step-t">Proeftuin live</div><p>De Digitale Gids live op het SURF Developer Platform, testen met studieloopbaanbegeleiders en taalmodellen via SURF en de AI Hub vergelijken.</p></div></div>
       <div class="step"><span class="num" style="background:var(--npuls-blauw);color:var(--npuls-wit)">2</span>
-        <div><div class="step-t">Route 2 voorbereiden</div><p>Container en handleidingen leverbaar maken; met deelnemende instellingen verkennen wat adoptie vraagt.</p></div></div>
+        <div><div class="step-t">Route 2 ontwerpen</div><p>Container en handleidingen gereedmaken; met deelnemende instellingen verkennen wat adoptie vraagt.</p></div></div>
       <div class="step"><span class="num" style="background:var(--npuls-oranje);color:var(--npuls-zwart)">3</span>
-        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar later kan landen. We verkennen of dit potentieel mogelijk is.</p></div></div>
+        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar kan landen, met MCP en een persona. We verkennen of dit potentieel mogelijk is.</p></div></div>
     </div>
   </div>
 </section>
@@ -794,7 +833,7 @@ Notities: ref-c-genummerd. Bron: verslag 1-12 (actiepunten: verhuizing naar SDP 
 
 <!-- BIJLAGE: na de afsluiting, achtergrond voor de werkgroep -->
 
-<!-- ========== 13. SCHEIDER BIJLAGE ==========
+<!-- ========== 17. SCHEIDER BIJLAGE ==========
 Notities: ref-b-scheider. Niet bedoeld om te bespreken; achtergrond, onder meer voor informatiemanagers, privacy officers en IT.
 -->
 <section class="slide s-lroze lay-sectie ref-scheider" data-deel="Bijlage">
@@ -804,8 +843,8 @@ Notities: ref-b-scheider. Niet bedoeld om te bespreken; achtergrond, onder meer 
   </div>
 </section>
 
-<!-- ========== 14. WIE DOET WAT ==========
-Notities: ref-a-tabel. Gebaseerd op notitie §04 (Wie doet wat), omgezet naar de drie routes. 'Taalmodel: toegang en kosten' = wie het contract met de aanbieder van het taalmodel heeft en de tokens betaalt. Route 3 is potentieel; alles daar is onder voorbehoud. Afgeleid: 'Niet nodig zonder persoonsgegevens' is onze lezing; de DPIA-vraag blijft bij de privacy officers.
+<!-- ========== 18. WIE DOET WAT ==========
+Notities: ref-a-tabel. Gebaseerd op notitie §04, omgezet naar de drie routes. Route 3 is potentieel; alles daar onder voorbehoud. Afgeleid: 'Niet nodig zonder persoonsgegevens' bij route 1.
 -->
 <section class="slide s-lgeel ref-b" data-deel="Bijlage">
   <div class="slide-head"><h2><span class="licht">Wie doet wat</span> per route</h2></div>
@@ -822,22 +861,6 @@ Notities: ref-a-tabel. Gebaseerd op notitie §04 (Wie doet wat), omgezet naar de
       </tbody>
     </table>
   </div>
-</section>
-
-<!-- ========== 15. WAT ROUTE 2 VRAAGT ==========
-Notities: ref-a-kaarten-g4. Bron: notitie §04 en §05 (eigen container: instelling host, installeert updates, sluit contract voor taalmodel, verwerkersovereenkomst met AI-leverancier; echt inloggen via SURFconext of Entra ID).
--->
-<section class="slide s-wit ref-b" data-deel="Bijlage">
-  <div class="slide-head"><h2><span class="licht">Wat route 2 vraagt</span> van de instelling</h2></div>
-  <div class="body">
-    <div class="grid g4">
-      <div class="card lblauw"><div class="ico blauw"><i class="fa-solid fa-server"></i></div><h3>IT-capaciteit</h3><p>De container veilig draaien, updates vanuit CEDA verwerken en koppelen met lokale data.</p></div>
-      <div class="card lgroen"><div class="ico groen"><i class="fa-solid fa-key"></i></div><h3>Taalmodel</h3><p>Verbinding met de AI Hub of met een taalmodel naar eigen keuze.</p></div>
-      <div class="card loranje"><div class="ico oranje"><i class="fa-solid fa-shield-halved"></i></div><h3>Privacy</h3><p>Vanaf de voortgangsmonitor: minimalisatie van data en waar nodig een DPIA.</p></div>
-      <div class="card lgeel"><div class="ico geel"><i class="fa-solid fa-right-to-bracket"></i></div><h3>Inloggen</h3><p>Koppeling met de accounts van de instelling, bijvoorbeeld Microsoft Entra ID of SURF Access.</p></div>
-    </div>
-  </div>
-  <div class="deco bogen"></div>
 </section>
 
 <!-- SLIDES:END -->
