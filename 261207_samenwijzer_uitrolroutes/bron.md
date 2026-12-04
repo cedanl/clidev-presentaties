@@ -31,7 +31,7 @@ type: split
 deel: Vertrekpunt
 Een mogelijke volgende fase is de voortgangsmonitor. SamenWijzer koppelt dan summatieve studiedata uit het studentinformatiesysteem, zoals behaalde resultaten, aan een overzicht van hulp zoals bijles en coaching. Student en studieloopbaanbegeleider zien zo waar de student staat en welke ondersteuning past.
 
-Welke gegevens precies meedoen, inventariseren we met de instellingen. Het gaat dan wel om persoonsgegevens, en dat vraagt een andere technische plek dan nu.
+Welke gegevens hiervoor precies nodig zijn en hoe deze kunnen worden gekoppeld, inventariseren we met de instellingen. Het gaat dan sowieso om persoonsgegevens, en dat vraagt een andere vorm van borging dan nu.
 Notes: Referentiepatroon ref-b-tegel (illustratie afstudeerhoed). Potentieel vervolg, nog geen besluit. Bron: stuurgroeppagina (hoofdfase 2 = Voortgangsmonitor: koppeling met summatieve studiedata uit het SIS en een catalogus met hulpmiddelen (bijles/coaching); doel: student en SLB'er inzicht en advies over leermogelijkheden inclusief passende hulp; tussenfases in inventarisatie met informatiemanagers en privacy officers); verslag 1-12 (vervolgfases met summatieve en formatieve studentdata vragen een andere hosting; haalbaarheid formatieve fase hangt af van datakwaliteit). Afgeleid: 'zoals behaalde resultaten' als voorbeeld van summatieve data. Het prototype in cedanl/samenwijzer laat dit al zien op synthetische data (voortgang per kerntaak en werkproces, risicosignalering).
 
 ## Slide 4 — Een werkend prototype, **nog geen dienst**
@@ -52,7 +52,7 @@ deel: Vertrekpunt
 Wie wat doet per route: zie de bijlage.
 Notes: Referentiepatroon ref-a-opties (drie kaarten naast elkaar, uit referentie A). Ed's notitie had scenario's A/B/C; deze routes zijn daarop gebaseerd maar anders ingedeeld (zie bijlage). Bron: verslag 1-12 (besluiten), toelichting Corneel.
 
-## Slide 6 — Nu: een **proeftuin** bij SURF
+## Slide 6 — Straks: een **proeftuin** bij SURF
 type: sectie
 deel: Proeftuin
 Route 1 · komende periode live
