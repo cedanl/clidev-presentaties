@@ -116,19 +116,21 @@ Notes: Referentiepatroon ref-b-tegel (illustratie verrekijker). Bron: verslag 1-
 ## Slide 14 — Wat we in route 3 **verkennen**
 type: split
 deel: Route 3
-In route 3 verkennen we twee technische mogelijkheden binnen EduGenAI.
+Naast de projectmatige verkenning van de doorontwikkeling en prioriteiten van EduGenAI kijken we naar technische standaardisatie in de interactie met taalmodellen.
 
-**Data koppelen via Model Context Protocol (MCP).** Een open standaard waarmee het taalmodel gegevens uit andere systemen kan raadplegen, zoals de OER of studiedata. EduGenAI staat dit nu nog niet toe.
+**LiteLLM API.** Eén standaardkoppelvlak voor de verbinding met verschillende taalmodellen.
 
-**Een persona voor de student.** Een vaste instructie die bepaalt hoe de assistent met de student communiceert, afgestemd op het taalniveau van de student (niveau 1 tot 4).
-Notes: Referentiepatroon ref-b-tegel (illustratie netwerk-blokken). Bron: toelichting Corneel (MCP voor het koppelen van data en een persona voor interactie met de student worden verkend in route 3); verslag 1-12 (SamenWijzer-logica als add-on, MCP en persona; MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1 tot 4 goed genoeg werkt). Uitleg van MCP is algemene kennis.
+**Model Context Protocol (MCP).** Een open standaard om gegevens uit andere systemen te koppelen, zoals de OER of studiedata. EduGenAI staat dit nu nog niet toe.
+
+**Een persona voor de student.** Een vaste instructie voor hoe de assistent met de student communiceert, afgestemd op het taalniveau (niveau 1 tot 4).
+Notes: Referentiepatroon ref-b-tegel (illustratie netwerk-blokken). Bron: toelichting Corneel (naast de projectmatige verkenning kijken we naar technische standaardisatie: LiteLLM API als standaardkoppelvlak voor taalmodellen; MCP voor het koppelen van data en een persona voor interactie met de student worden verkend in route 3); verslag 1-12 (SamenWijzer-logica als add-on, MCP en persona; MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1 tot 4 goed genoeg werkt). Uitleg van MCP is algemene kennis.
 
 ## Slide 15 — Wat we **het komende halfjaar** doen
 type: steps
 deel: Planning
 1. **Proeftuin live** · De Digitale Gids live op het SURF Developer Platform, testen met studieloopbaanbegeleiders en taalmodellen via SURF en de AI Hub vergelijken.
 2. **Route 2 ontwerpen** · Container en handleidingen gereedmaken; met deelnemende instellingen verkennen wat adoptie vraagt.
-3. **EduGenAI verkennen** · Met SURF nagaan of SamenWijzer daar kan landen, met MCP en een persona. We verkennen of dit potentieel mogelijk is.
+3. **EduGenAI verkennen** · Met SURF nagaan of SamenWijzer daar kan landen, met standaarden als LiteLLM en MCP en een persona. We verkennen of dit potentieel mogelijk is.
 Notes: Referentiepatroon ref-c-genummerd. Bron: verslag 1-12 (actiepunten: verhuizing naar SDP inplannen in de komende sprints; EduGenAI verkennen in het komende halfjaar; AI Hub eerst goede tests; SLB'ers testen na de kerstvakantie); toelichting Corneel.
 
 ## Slide 16 — Onderwijs bewegen.

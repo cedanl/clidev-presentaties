@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SamenWijzer: Technische Implementatie</title>
-<meta name="cedapress-bron" content="sha256:e761ab737723982c">
+<meta name="cedapress-bron" content="sha256:a14299e90109f5df">
 <meta name="cedapress-fancy" content="B">
 <!--
   cedapress HTML-frame (overgenomen uit clanna-frame v2: delen-navigatie, datacomponenten, GSAP-animaties) —
@@ -783,13 +783,13 @@ Notities: ref-b-tegel. Bron: verslag 1-12 (add-on in EduGenAI; verwerkersovereen
 </section>
 
 <!-- ========== 14. WAT WE VERKENNEN ==========
-Notities: ref-b-tegel. Bron: toelichting Corneel (MCP voor koppelen van data en persona voor interactie met de student worden verkend in route 3); verslag 1-12 (MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1 tot 4 goed genoeg werkt). Uitleg van MCP is algemene kennis.
+Notities: ref-b-tegel. Bron: toelichting Corneel (technische standaardisatie: LiteLLM API als standaardkoppelvlak voor taalmodellen; MCP voor koppelen van data en persona voor interactie met de student worden verkend in route 3); verslag 1-12 (MCP's nog niet toegestaan; onduidelijk of adaptief taalniveau 1 tot 4 goed genoeg werkt). Uitleg van MCP is algemene kennis.
 -->
 <section class="slide s-wit ref-b" data-deel="Route 3">
   <div class="deco bogen"></div>
   <div class="body">
     <div class="split ref-tekst">
-      <div class="ref-tegel blauw"><img src="npuls/illustraties/netwerk-blokken.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Wat we in route 3</span> verkennen</h2><p>In route 3 verkennen we twee technische mogelijkheden binnen EduGenAI.</p><p><strong>Data koppelen via Model Context Protocol (MCP).</strong> Een open standaard waarmee het taalmodel gegevens uit andere systemen kan raadplegen, zoals de OER of studiedata. EduGenAI staat dit nu nog niet toe.</p><p><strong>Een persona voor de student.</strong> Een vaste instructie die bepaalt hoe de assistent met de student communiceert, afgestemd op het taalniveau van de student (niveau 1 tot 4).</p></div>
+      <div class="ref-tegel blauw"><img src="npuls/illustraties/netwerk-blokken.svg" alt=""></div><div class="ref-lopend"><h2><span class="licht">Wat we in route 3</span> verkennen</h2><p>Naast de projectmatige verkenning van de doorontwikkeling en prioriteiten van EduGenAI kijken we naar technische standaardisatie in de interactie met taalmodellen.</p><p><strong>LiteLLM API.</strong> Eén standaardkoppelvlak voor de verbinding met verschillende taalmodellen.</p><p><strong>Model Context Protocol (MCP).</strong> Een open standaard om gegevens uit andere systemen te koppelen, zoals de OER of studiedata. EduGenAI staat dit nu nog niet toe.</p><p><strong>Een persona voor de student.</strong> Een vaste instructie voor hoe de assistent met de student communiceert, afgestemd op het taalniveau (niveau 1 tot 4).</p></div>
     </div>
   </div>
 </section>
@@ -806,7 +806,7 @@ Notities: ref-c-genummerd. Bron: verslag 1-12 (actiepunten); toelichting Corneel
       <div class="step"><span class="num" style="background:var(--npuls-blauw);color:var(--npuls-wit)">2</span>
         <div><div class="step-t">Route 2 ontwerpen</div><p>Container en handleidingen gereedmaken; met deelnemende instellingen verkennen wat adoptie vraagt.</p></div></div>
       <div class="step"><span class="num" style="background:var(--npuls-oranje);color:var(--npuls-zwart)">3</span>
-        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar kan landen, met MCP en een persona. We verkennen of dit potentieel mogelijk is.</p></div></div>
+        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar kan landen, met standaarden als LiteLLM en MCP en een persona. We verkennen of dit potentieel mogelijk is.</p></div></div>
     </div>
   </div>
 </section>
