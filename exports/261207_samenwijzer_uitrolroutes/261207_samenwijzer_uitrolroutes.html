@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SamenWijzer: Technische Implementatie</title>
-<meta name="cedapress-bron" content="sha256:31db8dc8c9cf2d16">
+<meta name="cedapress-bron" content="sha256:1f3d81b4f932be1a">
 <meta name="cedapress-fancy" content="B">
 <!--
   cedapress HTML-frame (overgenomen uit clanna-frame v2: delen-navigatie, datacomponenten, GSAP-animaties) —
@@ -729,6 +729,8 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
 .ref-rand-groen{--rand:var(--npuls-groen)}
 .card.ref-kaart{background:var(--npuls-wit);gap:.6em;outline:1px solid var(--licht-blauw)}
 .ref-kaart .pill{align-self:flex-start}
+.pill.roze-blauw{background:var(--npuls-roze);color:var(--npuls-blauw)}
+.ref-kaart p{opacity:1;color:var(--npuls-zwart)}
 .ref-kaart .nummer{font-size:clamp(28px,3vw,60px);font-weight:600;line-height:1;color:var(--rand)}
 .ref-vraag{display:flex;gap:1em;align-items:flex-start}
 .ref-vraag .ico{flex:none}
@@ -811,8 +813,8 @@ Notities: ref-a-opties met kaarten uit referentie C (gekleurde bovenrand, pil). 
       <div class="card ref-kaart ref-rand ref-rand-blauw">
         <span class="nummer">2</span>
         <h3>Binnen de instelling</h3>
-        <span class="pill blauw">Voor uitbreiding met gevoelige data</span>
-        <p>Zodra persoonsgegevens meedoen, draait SamenWijzer bij de instelling zelf.</p>
+        <span class="pill roze-blauw">Komende periode ontwerpen</span>
+        <p>Voor uitbreiding met gevoelige data.</p>
       </div>
       <div class="card ref-kaart ref-rand ref-rand-oranje">
         <span class="nummer">3</span>
@@ -903,7 +905,7 @@ Notities: ref-c-genummerd. Bron: verslag 1-12 (actiepunten: verhuizing naar SDP 
       <div class="step"><span class="num" style="background:var(--npuls-blauw);color:var(--npuls-wit)">2</span>
         <div><div class="step-t">Route 2 voorbereiden</div><p>Container en handleidingen leverbaar maken; met deelnemende instellingen verkennen wat adoptie vraagt.</p></div></div>
       <div class="step"><span class="num" style="background:var(--npuls-oranje);color:var(--npuls-zwart)">3</span>
-        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar later kan landen. Potentieel, geen toezegging.</p></div></div>
+        <div><div class="step-t">EduGenAI verkennen</div><p>Met SURF nagaan of SamenWijzer daar later kan landen. We verkennen of dit potentieel mogelijk is.</p></div></div>
     </div>
   </div>
 </section>
@@ -969,7 +971,7 @@ Notities: ref-a-kaarten-g4. Bron: notitie §04 en §05 (eigen container: instell
     <div class="grid g4">
       <div class="card lblauw"><div class="ico blauw"><i class="fa-solid fa-server"></i></div><h3>IT-capaciteit</h3><p>De container veilig draaien, updates vanuit CEDA verwerken en koppelen met lokale data.</p></div>
       <div class="card lgroen"><div class="ico groen"><i class="fa-solid fa-key"></i></div><h3>Taalmodel</h3><p>Verbinding met de AI Hub of met een taalmodel naar eigen keuze.</p></div>
-      <div class="card loranje"><div class="ico oranje"><i class="fa-solid fa-shield-halved"></i></div><h3>Privacy</h3><p>Vanaf fase 2: minimalisatie van data en waar nodig een DPIA.</p></div>
+      <div class="card loranje"><div class="ico oranje"><i class="fa-solid fa-shield-halved"></i></div><h3>Privacy</h3><p>Vanaf de voortgangsmonitor: minimalisatie van data en waar nodig een DPIA.</p></div>
       <div class="card lgeel"><div class="ico geel"><i class="fa-solid fa-right-to-bracket"></i></div><h3>Inloggen</h3><p>Koppeling met de accounts van de instelling, bijvoorbeeld Microsoft Entra ID of SURF Access.</p></div>
     </div>
   </div>

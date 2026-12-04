@@ -46,7 +46,7 @@ Notes: Referentiepatroon ref-b-tegel (illustratie laptop-dashboard). Bewust niet
 type: cards
 deel: Vertrekpunt
 1. **Proeftuin bij SURF** · komende periode live. Voor demo, testen en doorontwikkeling. Zonder persoonsgegevens.
-2. **Binnen de instelling** · voor uitbreiding met gevoelige data. Zodra persoonsgegevens meedoen, draait SamenWijzer bij de instelling zelf.
+2. **Binnen de instelling** · komende periode ontwerpen. Voor uitbreiding met gevoelige data.
 3. **Via EduGenAI** · we starten een verkenning. We verkennen of SamenWijzer later in de AI-dienst van SURF kan landen.
 
 Wie wat doet per route: zie de bijlage.
@@ -103,7 +103,7 @@ type: steps
 deel: Instellingen
 1. **Proeftuin live** · De Gids naar het SURF Developer Platform, testen met studieloopbaanbegeleiders, OpenAI via SURF en de AI Hub vergelijken.
 2. **Route 2 voorbereiden** · Container en handleidingen leverbaar maken; met deelnemende instellingen verkennen wat adoptie vraagt.
-3. **EduGenAI verkennen** · Met SURF nagaan of SamenWijzer daar later kan landen. Potentieel, geen toezegging.
+3. **EduGenAI verkennen** · Met SURF nagaan of SamenWijzer daar later kan landen. We verkennen of dit potentieel mogelijk is.
 Notes: Referentiepatroon ref-c-genummerd. Bron: verslag 1-12 (actiepunten: verhuizing naar SDP inplannen in de komende sprints; optie met EduGenAI verkennen in het komende halfjaar; open source modellen via AI Hub eerst goede tests ontwerpen; SLB'ers testen na de kerstvakantie); toelichting Corneel.
 
 ## Slide 13 — Onderwijs bewegen.
@@ -134,6 +134,6 @@ type: cards
 deel: Bijlage
 - **IT-capaciteit** · De container veilig draaien, updates vanuit CEDA verwerken en koppelen met lokale data.
 - **Taalmodel** · Verbinding met de AI Hub of met een taalmodel naar eigen keuze.
-- **Privacy** · Vanaf fase 2: minimalisatie van data en waar nodig een DPIA.
+- **Privacy** · Vanaf de voortgangsmonitor: minimalisatie van data en waar nodig een DPIA.
 - **Inloggen** · Koppeling met de accounts van de instelling, bijvoorbeeld Microsoft Entra ID of SURF Access.
 Notes: Referentiepatroon ref-a-kaarten-g4. Bron: notitie §04 en §05 (eigen container: instelling host, installeert updates, sluit contract voor taalmodel, verwerkersovereenkomst met AI-leverancier; echt inloggen via SURFconext of Entra ID).
