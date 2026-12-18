@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wie heeft jouw data in handen?</title>
-<meta name="cedapress-bron" content="sha256:16985f1dd6a0b900">
+<meta name="cedapress-bron" content="sha256:4a8d5433c1487a05">
 <meta name="cedapress-fancy" content="B">
 <!--
   cedapress HTML-frame (overgenomen uit clanna-frame v2: delen-navigatie, datacomponenten, GSAP-animaties) —
@@ -56,6 +56,7 @@ body{
   transform:translateY(14px);
   transition:opacity .38s ease,transform .38s ease,visibility .38s;
 }
+@media (min-aspect-ratio:16/9){.slide{padding:clamp(28px,7.47vh,80px) clamp(28px,9.78vh,110px) clamp(72px,7vh,104px)}}
 .slide.active{opacity:1;visibility:visible;transform:translateY(0);z-index:2}
 .slide>*{position:relative;z-index:3}
 /* slide-varianten (.s-*), kaartkleuren (.card.<kleur>), heldenkaart (.held) en icoontegels (.ico.<kleur>): npuls/web/npuls.css, gegenereerd uit design-tokens.json */
@@ -65,19 +66,25 @@ body{
    TYPOGRAFIE
    ============================================================ */
 h1{font-size:clamp(36px,5.2vw,110px);font-weight:600;line-height:1.05;letter-spacing:-.02em}
+@media (min-aspect-ratio:16/9){h1{font-size:clamp(36px,9.24vh,110px)}}
 h2{font-size:clamp(26px,3.7vw,76px);font-weight:600;line-height:1.1;letter-spacing:-.015em}
+@media (min-aspect-ratio:16/9){h2{font-size:clamp(26px,6.58vh,76px)}}
 h3{font-size:clamp(18px,2.1vw,44px);font-weight:600;line-height:1.2}
+@media (min-aspect-ratio:16/9){h3{font-size:clamp(18px,3.73vh,44px)}}
 p,li{font-size:clamp(16px,1.75vw,36px);line-height:1.42}
+@media (min-aspect-ratio:16/9){p,li{font-size:clamp(16px,3.11vh,36px)}}
 .lede{
   font-family:var(--font-secundair);font-weight:300;
   font-size:clamp(19px,2.2vw,46px);line-height:1.38;
   max-width:34ch;
 }
+@media (min-aspect-ratio:16/9){.lede{font-size:clamp(19px,3.91vh,46px)}}
 .label{
   display:inline-flex;align-items:center;gap:.5em;
   font-size:clamp(11px,1.05vw,22px);font-weight:600;
   text-transform:uppercase;letter-spacing:.08em;
 }
+@media (min-aspect-ratio:16/9){.label{font-size:clamp(11px,1.87vh,22px)}}
 .kicker{
   display:inline-block;align-self:flex-start;
   background:var(--accent);color:var(--paper);
@@ -86,10 +93,12 @@ p,li{font-size:clamp(16px,1.75vw,36px);line-height:1.42}
   text-transform:uppercase;letter-spacing:.08em;
   margin-bottom:clamp(14px,1.8vh,24px);
 }
+@media (min-aspect-ratio:16/9){.kicker{font-size:clamp(11px,1.87vh,22px)}}
 .s-blauw .kicker,.s-groen .kicker,.s-oranje .kicker{color:var(--npuls-zwart)}
 .slide-head{margin-bottom:clamp(14px,2.2vh,32px);flex-shrink:0;max-width:90%}
 .slide-head h2 .hl{color:var(--accent)}
 .sub{margin-top:.6em;opacity:.8;max-width:none;font-size:clamp(15px,1.55vw,32px)}
+@media (min-aspect-ratio:16/9){.sub{font-size:clamp(15px,2.76vh,32px)}}
 .body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-start}
 /* inhoud in het optische midden van de vrije ruimte: 40 % boven, 60 % onder. Geen lege onderhelft en geen lege band
    onder de titel (Aslam, 2026-11-12); gelijk aan OPTISCH in renderers/pptx/build_potx.py */
@@ -106,6 +115,7 @@ strong{font-weight:600}
    COMPONENTEN
    ============================================================ */
 .grid{display:grid;gap:clamp(12px,1.35vw,22px)}
+@media (min-aspect-ratio:16/9){.grid{gap:clamp(12px,2.40vh,22px)}}
 .g2{grid-template-columns:repeat(2,1fr)}
 .g3{grid-template-columns:repeat(3,1fr)}
 .g4{grid-template-columns:repeat(4,1fr)}
@@ -116,6 +126,7 @@ strong{font-weight:600}
   padding:clamp(16px,1.9vw,42px);
   display:flex;flex-direction:column;gap:.55em;
 }
+@media (min-aspect-ratio:16/9){.card{padding:clamp(16px,3.38vh,42px)}}
 .card.row{flex-direction:row;align-items:center;gap:1.2em}
 .card p{opacity:.85}
 .card h3{letter-spacing:-.01em}
@@ -126,40 +137,60 @@ strong{font-weight:600}
   display:grid;place-items:center;
   font-size:clamp(16px,1.65vw,32px);
 }
+@media (min-aspect-ratio:16/9){.ico{width:clamp(38px,6.93vh,76px);height:clamp(38px,6.93vh,76px);font-size:clamp(16px,2.93vh,32px)}}
 
 .steps{display:flex;flex-direction:column;gap:clamp(8px,1.3vh,20px)}
 .step{display:flex;gap:clamp(11px,1.1vw,18px);align-items:flex-start;
   background:var(--npuls-wit);border-radius:18px;padding:clamp(10px,.95vw,15px) clamp(13px,1.2vw,20px)}
+@media (min-aspect-ratio:16/9){.step{gap:clamp(11px,1.96vh,18px);padding:clamp(10px,1.69vh,15px) clamp(13px,2.13vh,20px)}}
 .step .num{
   flex-shrink:0;width:clamp(30px,2.4vw,46px);height:clamp(30px,2.4vw,46px);
   border-radius:99px;display:grid;place-items:center;font-weight:600;
   font-size:clamp(12px,1vw,22px);
 }
+@media (min-aspect-ratio:16/9){.step .num{width:clamp(30px,4.27vh,46px);height:clamp(30px,4.27vh,46px);font-size:clamp(12px,1.78vh,22px)}}
 .step-t{font-weight:600;font-size:clamp(16px,1.85vw,38px);margin-bottom:.2em}
+@media (min-aspect-ratio:16/9){.step-t{font-size:clamp(16px,3.29vh,38px)}}
 .step p{opacity:.8}
 
 /* componenten uit ceda-powerpoint-maker (Edwin): stapkolom, kerncijfer naast lead, heldenkaart, notitiebalk,
    inzichtregel, lijstkaart, pillenkaart. Kleuren alleen via tokens. */
 .steps.kol{flex-direction:row;align-items:stretch}
 .steps.kol .step{flex:1;flex-direction:column;gap:.7em;padding:clamp(14px,1.6vw,30px)}
+@media (min-aspect-ratio:16/9){.steps.kol .step{padding:clamp(14px,2.84vh,30px)}}
 .steps.kol .num{width:clamp(34px,3.4vw,66px);height:clamp(34px,3.4vw,66px);font-size:clamp(14px,1.35vw,26px)}
+@media (min-aspect-ratio:16/9){.steps.kol .num{width:clamp(34px,6.04vh,66px);height:clamp(34px,6.04vh,66px);font-size:clamp(14px,2.40vh,26px)}}
 .lead-cijfer{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(22px,3.4vw,64px);align-items:center}
+@media (min-aspect-ratio:16/9){.lead-cijfer{gap:clamp(22px,6.04vh,64px)}}
 .lead-cijfer .lead{font-size:clamp(24px,3.6vw,70px);line-height:1.25}
+@media (min-aspect-ratio:16/9){.lead-cijfer .lead{font-size:clamp(24px,6.40vh,70px)}}
 .lead-cijfer .card{min-height:clamp(200px,42vh,460px);justify-content:center;padding:clamp(22px,3vw,60px)}
+@media (min-aspect-ratio:16/9){.lead-cijfer .card{padding:clamp(22px,5.33vh,60px)}}
 .lead-cijfer .big-num{font-size:clamp(64px,10.5vw,200px)}
+@media (min-aspect-ratio:16/9){.lead-cijfer .big-num{font-size:clamp(64px,18.67vh,200px)}}
 .lead-cijfer .stat .cap{font-size:clamp(12px,1.2vw,24px);opacity:1}
+@media (min-aspect-ratio:16/9){.lead-cijfer .stat .cap{font-size:clamp(12px,2.13vh,24px)}}
 .lead-cijfer .card .big-num{color:var(--npuls-oranje)}
 .held{border-radius:20px;padding:clamp(22px,3vw,56px);display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(18px,2.4vw,44px);align-items:center;min-height:50vh}
+@media (min-aspect-ratio:16/9){.held{padding:clamp(22px,5.33vh,56px);gap:clamp(18px,4.27vh,44px)}}
 .held .eyebrow{font-size:clamp(11px,1.05vw,22px);font-weight:600;text-transform:uppercase;letter-spacing:.08em;margin-bottom:.8em}
+@media (min-aspect-ratio:16/9){.held .eyebrow{font-size:clamp(11px,1.87vh,22px)}}
 .held .vraag{font-family:var(--font-secundair);font-weight:300;font-size:clamp(24px,2.9vw,56px);line-height:1.2}
+@media (min-aspect-ratio:16/9){.held .vraag{font-size:clamp(24px,5.16vh,56px)}}
 .held img{width:100%;max-height:44vh;object-fit:contain}
 .notitie{background:var(--npuls-roze);color:var(--npuls-zwart);border-radius:20px;padding:clamp(12px,1.3vw,24px) clamp(16px,1.8vw,32px);display:flex;align-items:center;gap:1em;margin-top:clamp(12px,1.7vh,22px)}
+@media (min-aspect-ratio:16/9){.notitie{padding:clamp(12px,2.31vh,24px) clamp(16px,3.20vh,32px)}}
 .inzichten{display:flex;flex-direction:column;gap:clamp(8px,1.2vh,16px)}
 .inzicht{display:grid;grid-template-columns:auto clamp(70px,9vw,150px) 1fr auto;align-items:center;gap:clamp(12px,1.4vw,24px);background:var(--npuls-wit);border-radius:20px;padding:clamp(10px,1.1vw,20px) clamp(14px,1.5vw,26px)}
+@media (min-aspect-ratio:16/9){.inzicht{grid-template-columns:auto clamp(70px,16.00vh,150px) 1fr auto;gap:clamp(12px,2.49vh,24px);padding:clamp(10px,1.96vh,20px) clamp(14px,2.67vh,26px)}}
 .inzicht span:not(.tag){font-size:clamp(15px,1.6vw,32px)}
+@media (min-aspect-ratio:16/9){.inzicht span:not(.tag){font-size:clamp(15px,2.84vh,32px)}}
 .pillen li{font-size:clamp(15px,1.6vw,32px)}
+@media (min-aspect-ratio:16/9){.pillen li{font-size:clamp(15px,2.84vh,32px)}}
 .inzicht b{font-weight:600;font-size:clamp(17px,1.9vw,38px)}
+@media (min-aspect-ratio:16/9){.inzicht b{font-size:clamp(17px,3.38vh,38px)}}
 .inzicht .tag{font-size:clamp(18px,.95vw,22px);font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--npuls-blauw)}
+@media (min-aspect-ratio:16/9){.inzicht .tag{font-size:clamp(18px,1.69vh,22px)}}
 .pillen{list-style:none;display:flex;flex-direction:column;gap:.5em}
 .pillen li{background:var(--npuls-wit);border-radius:16px;padding:.55em 1em}
 .card .pillen li{background:var(--licht-blauw)}
@@ -169,6 +200,7 @@ strong{font-weight:600}
 
 .minirow{display:flex;justify-content:space-between;align-items:baseline;gap:1em;
   padding:.4em 0;border-bottom:1px solid rgba(0,0,0,.08);font-size:clamp(14px,1.6vw,34px)}
+@media (min-aspect-ratio:16/9){.minirow{font-size:clamp(14px,2.84vh,34px)}}
 .minirow b{font-weight:600;font-variant-numeric:tabular-nums}
 
 .badge{
@@ -177,27 +209,35 @@ strong{font-weight:600}
   padding:.28em .6em;border-radius:99px;margin-left:.45em;vertical-align:.08em;
   background:var(--npuls-zwart);color:var(--npuls-geel);
 }
+@media (min-aspect-ratio:16/9){.badge{font-size:clamp(9px,1.28vh,11px)}}
 
 /* scorebalken: --w op .bar-fill zet de lengte, animeert bij binnenkomst */
 .bars{display:grid;grid-template-columns:auto minmax(0,1fr) auto;
   column-gap:clamp(10px,1.1vw,18px);row-gap:clamp(8px,1.25vh,17px);align-items:center}
+@media (min-aspect-ratio:16/9){.bars{column-gap:clamp(10px,1.96vh,18px)}}
 .bar-row{display:contents}
 .bars.groot{row-gap:clamp(18px,3.4vh,44px)}
 .bars.groot .bar-track{height:clamp(36px,5vw,96px)}
+@media (min-aspect-ratio:16/9){.bars.groot .bar-track{height:clamp(36px,8.89vh,96px)}}
 /* kaart naast een grafiek die zegt wat opvalt: even hoog als de grafiek, zoals in de pptx */
 .card.takeaway{min-height:clamp(200px,46vh,500px);justify-content:center}
 .bars.groot .bar-name,.bars.groot .bar-val{font-size:clamp(18px,2vw,40px)}
+@media (min-aspect-ratio:16/9){.bars.groot .bar-name,.bars.groot .bar-val{font-size:clamp(18px,3.56vh,40px)}}
 .bar-name{font-weight:600;font-size:clamp(14px,1.6vw,34px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-aspect-ratio:16/9){.bar-name{font-size:clamp(14px,2.84vh,34px)}}
 .bar-name .tag{font-weight:400;opacity:.55;font-size:.82em}
 .bar-track{position:relative;height:clamp(20px,2.1vw,34px);background:rgba(0,0,0,.075);border-radius:99px;overflow:hidden}
+@media (min-aspect-ratio:16/9){.bar-track{height:clamp(20px,3.73vh,34px)}}
 .bar-fill{height:100%;border-radius:99px;width:0;transition:width .85s cubic-bezier(.2,.75,.3,1)}
 .slide.active .bar-fill{width:var(--w)}
 .bar-val{font-weight:600;font-variant-numeric:tabular-nums;font-size:clamp(14px,1.6vw,34px);min-width:3.4em;text-align:right}
+@media (min-aspect-ratio:16/9){.bar-val{font-size:clamp(14px,2.84vh,34px)}}
 .bar-row.win .bar-name{color:var(--npuls-blauw)}
 .bar-row.ref .bar-name,.bar-row.ref .bar-val{opacity:.55}
 .bar-row.ref .bar-name{font-style:italic}
 
 .legend{display:flex;flex-wrap:wrap;gap:clamp(10px,1.2vw,22px);margin-top:clamp(12px,1.6vh,20px);font-size:clamp(11px,.9vw,14px);opacity:.8}
+@media (min-aspect-ratio:16/9){.legend{gap:clamp(10px,2.13vh,22px);font-size:clamp(11px,1.60vh,14px)}}
 .legend span{display:inline-flex;align-items:center;gap:.5em}
 .swatch{width:13px;height:13px;border-radius:4px;display:inline-block}
 
@@ -215,22 +255,30 @@ strong{font-weight:600}
 .menti-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
   justify-content:center;gap:.7em;text-align:center;padding:clamp(18px,2.5vw,40px);
   background:var(--npuls-wit);border:2px dashed rgba(0,0,0,.18);border-radius:20px}
+@media (min-aspect-ratio:16/9){.menti-placeholder{padding:clamp(18px,4.44vh,40px)}}
 .menti-placeholder p{max-width:52ch;opacity:.75}
 .menti-placeholder code{font-family:ui-monospace,'SF Mono',Menlo,monospace;font-size:.92em;
   background:rgba(0,0,0,.06);padding:.15em .45em;border-radius:6px}
 .menti-hint{flex-shrink:0;font-size:clamp(10px,.85vw,13px);opacity:.6;text-align:center}
+@media (min-aspect-ratio:16/9){.menti-hint{font-size:clamp(10px,1.51vh,13px)}}
 
 /* procesketen: node → hop → node */
 .chain{display:flex;align-items:stretch;gap:clamp(6px,.75vw,12px)}
+@media (min-aspect-ratio:16/9){.chain{gap:clamp(6px,1.33vh,12px)}}
 .node{flex:1;display:flex;flex-direction:column;justify-content:center;background:var(--npuls-wit);border-radius:14px;padding:clamp(9px,.85vw,14px) clamp(10px,.95vw,16px);min-width:0}
+@media (min-aspect-ratio:16/9){.node{padding:clamp(9px,1.51vh,14px) clamp(10px,1.69vh,16px)}}
 .node b{display:block;font-size:clamp(16px,1.8vw,38px);font-weight:600}
+@media (min-aspect-ratio:16/9){.node b{font-size:clamp(16px,3.20vh,38px)}}
 .node span{display:block;font-size:clamp(14px,1.5vw,30px);opacity:.7;margin-top:.15em;line-height:1.35}
+@media (min-aspect-ratio:16/9){.node span{font-size:clamp(14px,2.67vh,30px)}}
 .node.lblauw{background:var(--licht-blauw)}
 .node.lgeel{background:var(--licht-geel)}
 .node.lgroen{background:var(--licht-groen)}
 .hop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.25em;flex-shrink:0;padding:0 .1em;color:var(--accent-2)}
 .hop b{font-size:clamp(10px,1vw,20px);font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+@media (min-aspect-ratio:16/9){.hop b{font-size:clamp(10px,1.78vh,20px)}}
 .hop i{font-size:clamp(12px,1vw,15px)}
+@media (min-aspect-ratio:16/9){.hop i{font-size:clamp(12px,1.78vh,15px)}}
 
 /* grafiek (inline SVG) */
 .chart-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
@@ -238,18 +286,24 @@ strong{font-weight:600}
 .chart .ax{font-family:var(--font-primair);font-size:15px;font-weight:500;fill:var(--npuls-zwart);opacity:.5}
 .chart .ann{font-family:var(--font-primair);font-size:15px;font-weight:600;opacity:.85}
 .chart-foot{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(10px,1.6vw,28px);margin-top:clamp(8px,1.2vh,16px)}
+@media (min-aspect-ratio:16/9){.chart-foot{gap:clamp(10px,2.84vh,28px)}}
 .chip{display:inline-flex;align-items:baseline;gap:.5em;background:var(--npuls-wit);border-radius:14px;padding:.55em .95em}
 .chip b{font-size:clamp(18px,2vw,42px);font-weight:600;letter-spacing:-.02em}
+@media (min-aspect-ratio:16/9){.chip b{font-size:clamp(18px,3.56vh,42px)}}
 .chip span{font-size:clamp(11px,.88vw,13.5px);font-weight:600;text-transform:uppercase;letter-spacing:.07em;opacity:.65}
+@media (min-aspect-ratio:16/9){.chip span{font-size:clamp(11px,1.56vh,13.5px)}}
 .src{font-size:clamp(10.5px,.85vw,13px);opacity:.55;margin-left:auto}
+@media (min-aspect-ratio:16/9){.src{font-size:clamp(10.5px,1.51vh,13px)}}
 
 /* tabel: rijen als witte pillen */
 table{width:100%;border-collapse:separate;border-spacing:0 clamp(5px,.5vw,10px);font-size:clamp(14px,1.5vw,32px)}
+@media (min-aspect-ratio:16/9){table{border-spacing:0 clamp(5px,0.89vh,10px);font-size:clamp(14px,2.67vh,32px)}}
 th{
   text-align:left;font-weight:600;font-size:clamp(11px,1.05vw,22px);
   text-transform:uppercase;letter-spacing:.07em;opacity:.6;
   padding:0 .8em .2em;
 }
+@media (min-aspect-ratio:16/9){th{font-size:clamp(11px,1.87vh,22px)}}
 td{padding:.5em .8em;background:var(--npuls-wit);vertical-align:top}
 tr td:first-child{border-radius:12px 0 0 12px;font-weight:600}
 tr td:last-child{border-radius:0 12px 12px 0}
@@ -260,24 +314,31 @@ tr td:last-child{border-radius:0 12px 12px 0}
   font-size:clamp(20px,2.5vw,36px);line-height:1.25;
   max-width:24ch;
 }
+@media (min-aspect-ratio:16/9){.pull{font-size:clamp(20px,4.44vh,36px)}}
 .big-num{font-size:clamp(40px,5vw,76px);font-weight:600;line-height:.95;letter-spacing:-.03em}
+@media (min-aspect-ratio:16/9){.big-num{font-size:clamp(40px,8.89vh,76px)}}
 .stat{display:flex;flex-direction:column;gap:.25em}
 .stat .cap{font-size:clamp(12px,.95vw,22px);font-weight:600;text-transform:uppercase;letter-spacing:.08em;opacity:.7}
+@media (min-aspect-ratio:16/9){.stat .cap{font-size:clamp(12px,1.69vh,22px)}}
 
 ul.ticks{list-style:none;display:flex;flex-direction:column;gap:.55em}
 ul.ticks li{display:flex;gap:.7em;align-items:flex-start}
 ul.ticks li i{margin-top:.28em;font-size:.82em;color:var(--accent)}
 ul.ticks.groot{gap:.8em}
 ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
+@media (min-aspect-ratio:16/9){ul.ticks.groot li{font-size:clamp(18px,3.38vh,30px)}}
 
 .split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(22px,3vw,58px);align-items:center;flex:1;min-height:0}
+@media (min-aspect-ratio:16/9){.split{gap:clamp(22px,5.33vh,58px)}}
 
 /* Npuls-illustraties (npuls/illustraties) */
 .illu{display:block;width:100%;height:auto;max-height:min(52vh,520px);object-fit:contain}
 .illu-sm{display:block;width:clamp(64px,7vw,120px);height:auto}
+@media (min-aspect-ratio:16/9){.illu-sm{width:clamp(64px,12.44vh,120px)}}
 
 /* logo (npuls/logos/npuls-logo-roze.jpg, roze achtergrond: alleen op s-roze) */
 .logo{width:clamp(120px,13vw,220px);height:auto;display:block}
+@media (min-aspect-ratio:16/9){.logo{width:clamp(120px,23.11vh,220px)}}
 
 /* ============================================================
    VORMENTAAL — decoratieve SVG's in de hoeken
@@ -301,7 +362,9 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
   width:clamp(110px,14vw,270px);height:auto;
   filter:var(--logo-filter,none);
 }
+@media (min-aspect-ratio:16/9){.npuls-logo{left:clamp(28px,9.78vh,110px);width:clamp(110px,24.89vh,270px)}}
 .npuls-logo.groot{position:relative;top:auto;left:auto;width:clamp(220px,25vw,440px)}
+@media (min-aspect-ratio:16/9){.npuls-logo.groot{width:clamp(220px,44.44vh,440px)}}
 .slide:has(.npuls-logo:not(.groot)){padding-top:clamp(96px,18vh,200px)}
 .s-blauw,.s-groen,.s-oranje{--logo-filter:invert(1)}
 .partner-paneel{--logo-filter:none}
@@ -312,6 +375,7 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
   position:absolute;right:0;bottom:0;z-index:1;pointer-events:none;
   width:clamp(110px,14.5vw,280px);aspect-ratio:1;
 }
+@media (min-aspect-ratio:16/9){.bogen{width:clamp(110px,25.78vh,280px)}}
 .bogen svg{display:block;width:100%;height:100%}
 .bogen path{fill:var(--boog,var(--npuls-oranje))}
 .s-geel,.s-oranje{--boog:var(--npuls-zwart)}
@@ -326,8 +390,11 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 .lay-titel .body::before{flex:1 1 0}
 .lay-titel .body::after{display:none}
 .lay-titel h1{font-size:clamp(44px,6.8vw,132px);color:var(--npuls-oranje);max-width:none;letter-spacing:-.025em}
+@media (min-aspect-ratio:16/9){.lay-titel h1{font-size:clamp(44px,12.09vh,132px)}}
 .lay-titel .lede{font-family:var(--font-primair);font-weight:400;color:var(--npuls-oranje);font-size:clamp(19px,2.4vw,46px);margin-top:clamp(8px,1.4vh,20px);max-width:40ch}
+@media (min-aspect-ratio:16/9){.lay-titel .lede{font-size:clamp(19px,4.27vh,46px)}}
 .lay-titel .meta{margin-top:clamp(32px,9vh,120px);font-family:var(--font-secundair);font-weight:300;font-size:clamp(16px,1.85vw,36px);line-height:1.6}
+@media (min-aspect-ratio:16/9){.lay-titel .meta{font-size:clamp(16px,3.29vh,36px)}}
 .lay-titel .meta p{font-size:inherit;line-height:inherit}
 
 /* Titeldia 3 — grijze driehoek links op een verzadigde slide */
@@ -339,13 +406,16 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 .lay-driehoek .body{justify-content:center}
 .lay-driehoek .body::before,.lay-driehoek .body::after{display:none}
 .lay-driehoek h1{font-size:clamp(38px,5vw,74px);max-width:15ch}
+@media (min-aspect-ratio:16/9){.lay-driehoek h1{font-size:clamp(38px,8.89vh,74px)}}
 
 /* Sectiescheider — vol vlak, grote kop onderaan, bogen */
 .slide.lay-sectie{padding-bottom:clamp(96px,13vh,150px)}
 .lay-sectie .body{justify-content:flex-end}
 .lay-sectie .body::before,.lay-sectie .body::after{display:none}
 .lay-sectie .nr{font-size:clamp(15px,1.3vw,20px);font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-bottom:.6em}
+@media (min-aspect-ratio:16/9){.lay-sectie .nr{font-size:clamp(15px,2.31vh,20px)}}
 .lay-sectie h1{font-size:clamp(44px,6vw,92px);max-width:14ch}
+@media (min-aspect-ratio:16/9){.lay-sectie h1{font-size:clamp(44px,10.67vh,92px)}}
 
 /* Tussendia — gekleurde band links, grijs vlak rechts */
 .lay-band{
@@ -353,13 +423,17 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
   display:grid;grid-template-columns:32% 1fr;padding:0;
 }
 .lay-band>.band-l{padding:clamp(28px,4.2vw,80px) clamp(24px,3vw,56px) clamp(72px,7vh,104px) clamp(28px,5.5vw,110px);display:flex;flex-direction:column;justify-content:flex-end}
+@media (min-aspect-ratio:16/9){.lay-band>.band-l{padding:clamp(28px,7.47vh,80px) clamp(24px,5.33vh,56px) clamp(72px,7vh,104px) clamp(28px,9.78vh,110px)}}
 .lay-band>.band-r{color:var(--npuls-zwart);padding:clamp(28px,4.2vw,80px) clamp(28px,5.5vw,110px) clamp(72px,7vh,104px) clamp(28px,4vw,72px);display:flex;flex-direction:column;justify-content:center;min-width:0}
+@media (min-aspect-ratio:16/9){.lay-band>.band-r{padding:clamp(28px,7.47vh,80px) clamp(28px,9.78vh,110px) clamp(72px,7vh,104px) clamp(28px,7.11vh,72px)}}
 .lay-band .band-l .big-num{font-size:clamp(64px,8vw,140px)}
+@media (min-aspect-ratio:16/9){.lay-band .band-l .big-num{font-size:clamp(64px,14.22vh,140px)}}
 
 /* Quote — Cooper, groot, met openingsteken in de accentkleur */
 .lay-quote .body{justify-content:center}
 .lay-quote .body::before,.lay-quote .body::after{display:none}
 .quote{font-family:var(--font-secundair);font-weight:300;font-size:clamp(28px,4vw,80px);line-height:1.15;max-width:20ch}
+@media (min-aspect-ratio:16/9){.quote{font-size:clamp(28px,7.11vh,80px)}}
 .quote::before{content:'\201C';display:block;color:var(--accent-2);font-size:1.9em;line-height:.6;margin-bottom:.15em}
 .lay-quote .split{grid-template-columns:1.8fr 1fr}
 .lay-quote .quote{max-width:24ch}
@@ -391,17 +465,20 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 .partner-paneel{position:absolute;right:0;top:0;bottom:0;width:50%;z-index:1;background:var(--npuls-roze);
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vh,40px)}
 .partner-logos{display:flex;gap:clamp(18px,2.4vw,44px);align-items:center;flex-wrap:wrap;justify-content:center}
+@media (min-aspect-ratio:16/9){.partner-logos{gap:clamp(18px,4.27vh,44px)}}
 .partner-logos img{height:clamp(36px,5vh,64px);width:auto}
 
 /* Einddia: zoals de potx: tegelmozaïek links, groot logo vanaf het midden, "Onderwijs bewegen." eronder, CC-licentie */
 .lay-eind{padding-left:max(50vw,calc(100vh*2/3 + clamp(36px,5vw,96px)))}
 .lay-eind .npuls-logo.groot{width:min(39.5vw,calc(100vw - 100vh*2/3 - 2*clamp(36px,5vw,96px)))}
 .lay-eind .payoff{font-weight:400;font-size:clamp(20px,2.9vw,56px);margin-top:clamp(14px,3vh,34px)}
+@media (min-aspect-ratio:16/9){.lay-eind .payoff{font-size:clamp(20px,5.16vh,56px)}}
 .lay-eind .payoff strong{font-weight:600}
 .lay-eind .tegels{left:0;right:auto}
 .lay-eind .body{justify-content:center;align-items:flex-start}
 .lay-eind .body::before,.lay-eind .body::after{display:none}
 .cc{position:absolute;right:clamp(28px,4vw,80px);bottom:clamp(22px,4vh,48px);width:clamp(90px,8vw,150px);height:auto;z-index:3}
+@media (min-aspect-ratio:16/9){.cc{right:clamp(28px,7.11vh,80px);width:clamp(90px,14.22vh,150px)}}
 
 @media (max-aspect-ratio:4/3){
   .lay-blokken,.lay-eind{padding-left:clamp(28px,5.5vw,110px);padding-right:clamp(28px,5.5vw,110px)}
@@ -416,13 +493,17 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 .foto{display:block;width:100%;height:auto;max-height:min(58vh,560px);object-fit:cover;border-radius:20px}
 /* Wie zijn wij: zoals de pptx: foto 3:2 op de marge, projecten ernaast in het midden */
 .team{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,3.6vw,72px);align-items:center}
+@media (min-aspect-ratio:16/9){.team{gap:clamp(24px,6.40vh,72px)}}
 .team .foto{height:min(58vh,calc((100vw - 2*clamp(28px,5.5vw,110px)) * .38));width:auto;max-height:none;aspect-ratio:3/2;object-position:50% 30%}
 .projecten .lede{margin-bottom:.5em}
 .projecten p+p{margin-top:.45em}
 .projecten strong{color:var(--accent)}
 .linkkaart{background:var(--npuls-wit);border-radius:20px;padding:clamp(16px,1.6vw,28px);display:flex;flex-direction:column;align-items:center;gap:.7em;text-decoration:none;color:var(--npuls-zwart)}
+@media (min-aspect-ratio:16/9){.linkkaart{padding:clamp(16px,2.84vh,28px)}}
 .linkkaart b{font-size:clamp(16px,1.7vw,36px);font-weight:600}
+@media (min-aspect-ratio:16/9){.linkkaart b{font-size:clamp(16px,3.02vh,36px)}}
 .pill{display:inline-block;padding:.38em 1.1em;border-radius:99px;font-size:clamp(11px,1.05vw,22px);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+@media (min-aspect-ratio:16/9){.pill{font-size:clamp(11px,1.87vh,22px)}}
 .pill.blauw{background:var(--npuls-blauw);color:var(--npuls-roze)}
 .pill.groen{background:var(--npuls-groen);color:var(--npuls-zwart)}
 .pill.oranje{background:var(--npuls-oranje);color:var(--npuls-zwart)}
@@ -436,15 +517,21 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 .tracker{--fasen:5;display:flex;flex-direction:column}
 .tr-kop,.tr-rij{display:grid;grid-template-columns:minmax(12ch,1.5fr) repeat(var(--fasen),minmax(0,1fr)) minmax(10ch,1.3fr);
   column-gap:clamp(4px,.45vw,8px);align-items:center}
+@media (min-aspect-ratio:16/9){.tr-kop,.tr-rij{column-gap:clamp(4px,0.80vh,8px)}}
 .tr-kop{padding-bottom:.45em;border-bottom:2px solid var(--npuls-blauw)}
 .tr-kop span{font-size:clamp(9.5px,.78vw,12px);font-weight:600;text-transform:uppercase;letter-spacing:.06em;text-align:center;opacity:.75}
+@media (min-aspect-ratio:16/9){.tr-kop span{font-size:clamp(9.5px,1.39vh,12px)}}
 .tr-kop span:first-child,.tr-kop span:last-child{text-align:left}
 .tr-rij{padding:clamp(5px,.75vh,10px) 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .tr-rij>b{font-weight:600;font-size:clamp(12.5px,1.05vw,16px);line-height:1.2}
+@media (min-aspect-ratio:16/9){.tr-rij>b{font-size:clamp(12.5px,1.87vh,16px)}}
 .tr-rij>b small{display:block;font-weight:400;font-size:.78em;opacity:.65}
 .tr-stand{font-size:clamp(11.5px,.95vw,14.5px);padding-left:clamp(8px,1vw,16px);opacity:.85}
+@media (min-aspect-ratio:16/9){.tr-stand{font-size:clamp(11.5px,1.69vh,14.5px);padding-left:clamp(8px,1.78vh,16px)}}
 .tr-groep{font-size:clamp(10px,.8vw,12.5px);font-weight:600;text-transform:uppercase;letter-spacing:.07em;opacity:.6;margin-top:clamp(8px,1.2vh,14px)}
+@media (min-aspect-ratio:16/9){.tr-groep{font-size:clamp(10px,1.42vh,12.5px)}}
 .seg{position:relative;height:clamp(14px,1.3vw,22px);border-radius:6px;background:rgba(0,0,0,.06);overflow:hidden}
+@media (min-aspect-ratio:16/9){.seg{height:clamp(14px,2.31vh,22px)}}
 .seg i{position:absolute;inset:0;border-radius:6px;transform-origin:left}
 .seg.af i{background:var(--npuls-blauw)}
 .seg.nu i{background:var(--npuls-oranje)}
@@ -452,38 +539,48 @@ ul.ticks.groot li{font-size:clamp(18px,1.9vw,30px);line-height:1.3}
 
 /* tijdlijn met NU-lijn: --n kolommen op de as, balken met --van/--tot (in kolommen) */
 .tijdlijn{--n:12;--naam:clamp(130px,15vw,260px);--gat:clamp(10px,1.2vw,20px);position:relative}
+@media (min-aspect-ratio:16/9){.tijdlijn{--naam:clamp(130px,26.67vh,260px);--gat:clamp(10px,2.13vh,20px)}}
 .tl-as,.tl-rij{display:grid;grid-template-columns:var(--naam) 1fr;column-gap:var(--gat);align-items:center}
 .tl-as>div{display:grid;grid-template-columns:repeat(var(--n),1fr);border-bottom:2px solid var(--npuls-blauw)}
 .tl-as span{font-size:clamp(9.5px,.78vw,12.5px);font-weight:600;opacity:.65;padding-bottom:.35em;white-space:nowrap}
+@media (min-aspect-ratio:16/9){.tl-as span{font-size:clamp(9.5px,1.39vh,12.5px)}}
 .tl-rij{height:clamp(42px,6vh,64px);border-bottom:1px solid rgba(0,0,0,.08)}
 .tl-rij>b{font-weight:600;font-size:clamp(12.5px,1.05vw,16px);line-height:1.2}
+@media (min-aspect-ratio:16/9){.tl-rij>b{font-size:clamp(12.5px,1.87vh,16px)}}
 .tl-rij>b small{display:block;font-weight:400;font-size:.78em;opacity:.65}
 .tl-baan{position:relative;height:100%}
 .tl-balk{position:absolute;top:22%;bottom:22%;left:calc(var(--van) / var(--n) * 100%);width:calc((var(--tot) - var(--van)) / var(--n) * 100%);
   border-radius:10px;background:var(--npuls-blauw);color:var(--npuls-wit);font-style:normal;font-weight:600;
   font-size:clamp(10.5px,.85vw,13px);display:flex;align-items:center;justify-content:flex-end;padding:0 .8em;white-space:nowrap;transform-origin:left}
+@media (min-aspect-ratio:16/9){.tl-balk{font-size:clamp(10.5px,1.51vh,13px)}}
 .tl-balk.verwacht{background:repeating-linear-gradient(135deg,var(--npuls-oranje) 0 12px,var(--licht-oranje) 12px 24px);color:var(--npuls-zwart)}
 .tl-balk.licht{background:var(--licht-groen);color:var(--npuls-zwart);border:2px dashed var(--npuls-groen)}
 .tl-nu{position:absolute;top:0;bottom:0;border-left:2px dashed var(--npuls-oranje);pointer-events:none;
   left:calc(var(--naam) + var(--gat) + (100% - var(--naam) - var(--gat)) * var(--op) / var(--n))}
 .tl-nu span{position:absolute;bottom:-1.6em;left:0;transform:translateX(-50%);font-size:clamp(10px,.8vw,12.5px);font-weight:600;
   letter-spacing:.08em;text-transform:uppercase;color:var(--npuls-oranje);white-space:nowrap}
+@media (min-aspect-ratio:16/9){.tl-nu span{font-size:clamp(10px,1.42vh,12.5px)}}
 
 /* voor/na: twee panelen met een stroom van nodes en de gevolgen */
 .voorna{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(12px,1.6vw,28px);align-items:stretch}
+@media (min-aspect-ratio:16/9){.voorna{gap:clamp(12px,2.84vh,28px)}}
 .vn-paneel{background:var(--npuls-wit);border-radius:20px;padding:clamp(14px,1.4vw,24px);display:flex;flex-direction:column;gap:clamp(8px,1.1vh,14px)}
+@media (min-aspect-ratio:16/9){.vn-paneel{padding:clamp(14px,2.49vh,24px)}}
 .vn-paneel.na{box-shadow:inset 0 0 0 3px var(--npuls-groen)}
 .vn-kop{display:flex;align-items:center;gap:.7em;font-weight:600;font-size:clamp(14px,1.18vw,18px)}
+@media (min-aspect-ratio:16/9){.vn-kop{font-size:clamp(14px,2.10vh,18px)}}
 .vn-flow{display:flex;flex-direction:column;align-items:stretch;gap:clamp(3px,.5vh,6px)}
 .vn-flow .node{background:var(--licht-blauw);flex:none}
 .vn-paneel.voor .vn-flow .node{background:var(--licht-oranje)}
 .vn-flow>i{align-self:center;font-size:clamp(11px,.9vw,14px);opacity:.55}
+@media (min-aspect-ratio:16/9){.vn-flow>i{font-size:clamp(11px,1.60vh,14px)}}
 .vn-gevolg{list-style:none;display:flex;flex-direction:column;gap:.35em;margin-top:auto;padding-top:.5em;border-top:1px solid rgba(0,0,0,.08)}
 .vn-gevolg li{display:flex;gap:.6em;align-items:flex-start}
 .vn-gevolg li i{margin-top:.3em;font-size:.85em}
 .voor .vn-gevolg li i{color:var(--npuls-oranje)}
 .na .vn-gevolg li i{color:var(--npuls-groen)}
 .vn-pijl{display:grid;place-items:center;font-size:clamp(20px,2vw,32px);color:var(--accent)}
+@media (min-aspect-ratio:16/9){.vn-pijl{font-size:clamp(20px,3.56vh,32px)}}
 
 /* risicotabel: table.risico, stip in de eerste kolom geeft het niveau */
 .niv{display:inline-block;width:.75em;height:.75em;border-radius:99px;margin-right:.55em;vertical-align:.02em}
@@ -495,13 +592,17 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
 /* probleem → les */
 .lessen{display:flex;flex-direction:column;gap:clamp(6px,1vh,12px)}
 .les-kop,.les{display:grid;grid-template-columns:1fr clamp(30px,3.4vw,56px) 1.1fr;align-items:stretch}
+@media (min-aspect-ratio:16/9){.les-kop,.les{grid-template-columns:1fr clamp(30px,6.04vh,56px) 1.1fr}}
 .les-kop span{font-size:clamp(10px,.8vw,12.5px);font-weight:600;text-transform:uppercase;letter-spacing:.08em;opacity:.65}
+@media (min-aspect-ratio:16/9){.les-kop span{font-size:clamp(10px,1.42vh,12.5px)}}
 .les-kop span:last-child{color:var(--accent);opacity:1}
 .les-l,.les-r{border-radius:16px;padding:clamp(9px,1vw,15px) clamp(12px,1.3vw,20px);display:flex;align-items:center;gap:.7em}
+@media (min-aspect-ratio:16/9){.les-l,.les-r{padding:clamp(9px,1.78vh,15px) clamp(12px,2.31vh,20px)}}
 .les-l{background:var(--npuls-wit);font-weight:600}
 .les-r{background:var(--npuls-blauw);color:var(--npuls-wit)}
 .les-r i{color:var(--npuls-geel)}
 .les>i{align-self:center;justify-self:center;color:var(--accent-2);font-size:clamp(14px,1.2vw,20px)}
+@media (min-aspect-ratio:16/9){.les>i{font-size:clamp(14px,2.13vh,20px)}}
 
 /* ============================================================
    NAVIGATIE — linksonder (rechtsonder is voor de bogen)
@@ -512,6 +613,7 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
   padding:clamp(12px,1.4vh,20px) clamp(28px,5.5vw,110px);
   pointer-events:none;
 }
+@media (min-aspect-ratio:16/9){.nav{gap:clamp(14px,2.84vh,26px);padding:clamp(12px,1.4vh,20px) clamp(28px,9.78vh,110px)}}
 .nav.na-tegels{left:calc(100vh*2/3)}
 .dots{display:flex;gap:7px;pointer-events:auto}
 .dot{
@@ -521,6 +623,7 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
 .dot.on{opacity:1;width:24px}
 .nav-right{display:flex;align-items:center;gap:14px;pointer-events:auto}
 .counter{font-size:clamp(11px,.9vw,13px);font-weight:600;letter-spacing:.06em;font-variant-numeric:tabular-nums;opacity:.65}
+@media (min-aspect-ratio:16/9){.counter{font-size:clamp(11px,1.60vh,13px)}}
 .navbtn{
   width:34px;height:34px;border-radius:99px;border:1.5px solid currentColor;
   background:transparent;color:inherit;cursor:pointer;
@@ -529,8 +632,10 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
 .navbtn:hover{opacity:1}
 /* delen: verschijnen zodra een slide data-deel heeft, en vervangen dan de stippen */
 .delen{display:flex;flex-wrap:wrap;gap:clamp(10px,1.3vw,22px);pointer-events:auto}
+@media (min-aspect-ratio:16/9){.delen{gap:clamp(10px,2.31vh,22px)}}
 .delen button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:.5em;
   font-size:clamp(10.5px,.85vw,13px);font-weight:600;letter-spacing:.03em;opacity:.5;transition:opacity .2s}
+@media (min-aspect-ratio:16/9){.delen button{font-size:clamp(10.5px,1.51vh,13px)}}
 .delen button::before{content:'';width:8px;height:8px;border-radius:99px;background:currentColor;opacity:.35}
 .delen button:hover,.delen button.on{opacity:1}
 .delen button.on::before{background:var(--deel-acc,currentColor);opacity:1}
@@ -539,6 +644,7 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
   position:fixed;top:clamp(18px,2.4vh,30px);right:clamp(28px,5.5vw,110px);z-index:20;
   font-size:clamp(11px,.88vw,13px);font-weight:600;letter-spacing:.09em;text-transform:uppercase;opacity:.55;
 }
+@media (min-aspect-ratio:16/9){.brand{right:clamp(28px,9.78vh,110px);font-size:clamp(11px,1.56vh,13px)}}
 
 /* lage schermen (beamers, 768px-laptops): alles een slag compacter */
 @media (max-height:840px){
@@ -565,25 +671,33 @@ table.risico td:last-child{color:var(--npuls-blauw);font-weight:600}
 <style data-bron="referentiedeck">
 /* uit referentiedeck A (CEDA in 2027 prioriteren): agenda, werkvormen met timer en invulvelden, verslag */
 .headrow{display:flex;justify-content:space-between;align-items:flex-start;gap:clamp(16px,2vw,32px);flex-shrink:0}
+@media (min-aspect-ratio:16/9){.headrow{gap:clamp(16px,3.56vh,32px)}}
 .headrow .slide-head{max-width:none;flex:1}
 table.agenda{font-size:clamp(14px,1.3vw,20px);border-spacing:0 clamp(6px,1vh,11px)}
+@media (min-aspect-ratio:16/9){table.agenda{font-size:clamp(14px,2.31vh,20px)}}
 table.agenda td{padding:clamp(11px,1.5vh,20px) 1em}
 .timer{margin-top:clamp(22px,3.4vh,40px);display:flex;align-items:center;gap:.6em;background:var(--npuls-wit);border-radius:20px;padding:.5em .6em .5em 1.1em;flex-shrink:0}
 .timer .t-display{font-size:clamp(28px,3.2vw,52px);font-weight:600;font-variant-numeric:tabular-nums;min-width:3.4ch;line-height:1;letter-spacing:-.02em}
+@media (min-aspect-ratio:16/9){.timer .t-display{font-size:clamp(28px,5.69vh,52px)}}
 .timer button{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:clamp(12px,1vw,15px);padding:.65em 1.1em;border-radius:99px;background:var(--npuls-blauw);color:var(--npuls-geel)}
+@media (min-aspect-ratio:16/9){.timer button{font-size:clamp(12px,1.78vh,15px)}}
 .timer button.sec{background:var(--npuls-roze);color:var(--npuls-blauw)}
 .timer.done{background:var(--npuls-oranje)}
 .timer.done .t-display{animation:ref-blink 1s steps(2) infinite}
 @keyframes ref-blink{50%{opacity:.3}}
 .field{background:var(--npuls-wit);border:2px dashed rgba(0,0,0,.2);border-radius:12px;padding:.55em .9em;font-size:clamp(13px,1.1vw,18px);line-height:1.45;outline:none;min-height:2.6em}
+@media (min-aspect-ratio:16/9){.field{font-size:clamp(13px,1.96vh,18px)}}
 .field:focus{border:2px solid var(--npuls-blauw)}
 .field:empty::before{content:attr(data-ph);opacity:.45}
 .fills{display:flex;flex-direction:column;gap:clamp(7px,1.1vh,14px)}
 .fill-row{display:grid;grid-template-columns:minmax(200px,22%) 1fr;gap:1.2em;align-items:center}
 .fill-row .lbl{display:flex;align-items:center;gap:.8em;font-weight:600;font-size:clamp(14px,1.2vw,19px);line-height:1.2}
+@media (min-aspect-ratio:16/9){.fill-row .lbl{font-size:clamp(14px,2.13vh,19px)}}
 .savebar{display:flex;align-items:center;gap:1em;margin-top:clamp(12px,2vh,26px)}
 .savebtn{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:clamp(13px,1.05vw,16px);padding:.75em 1.3em;border-radius:99px;background:var(--npuls-blauw);color:var(--npuls-geel)}
+@media (min-aspect-ratio:16/9){.savebtn{font-size:clamp(13px,1.87vh,16px)}}
 .savestate{font-size:clamp(11px,.9vw,14px);opacity:.7}
+@media (min-aspect-ratio:16/9){.savestate{font-size:clamp(11px,1.60vh,14px)}}
 @media print{.savebar,.timer button{display:none}}
 /* stippen op het canvas: Npuls heeft geen rood, dus rood = oranje met donkere rand; het woord staat erbij */
 .ref-stip{display:inline-block;width:.8em;height:.8em;border-radius:99px;margin-right:.45em;vertical-align:-.05em;flex:none}
@@ -591,9 +705,53 @@ table.agenda td{padding:clamp(11px,1.5vh,20px) 1em}
 .ref-stip.oranje{background:var(--npuls-geel)}
 .ref-stip.rood{background:var(--npuls-oranje);box-shadow:0 0 0 2px var(--npuls-zwart)}
 table.ref-prod{font-size:clamp(14px,1.35vw,26px)}
+@media (min-aspect-ratio:16/9){table.ref-prod{font-size:clamp(14px,2.40vh,26px)}}
 table.ref-prod td{padding:.55em .7em;line-height:1.3}
 .ref-voet{margin-top:clamp(12px,2vh,24px);font-size:clamp(13px,1.1vw,18px);opacity:.75}
+@media (min-aspect-ratio:16/9){.ref-voet{font-size:clamp(13px,1.96vh,18px)}}
 table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
+/* v2: ruwe data, schermafbeeldingen en QR-codes */
+.ref-code{margin:0;background:var(--licht-blauw);border-radius:14px;padding:clamp(10px,1.2vw,20px) clamp(12px,1.4vw,24px);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:clamp(11px,1.05vw,20px);line-height:1.6;white-space:pre;overflow:hidden;color:var(--npuls-zwart)}
+@media (min-aspect-ratio:16/9){.ref-code{padding:clamp(10px,2.13vh,20px) clamp(12px,2.49vh,24px);font-size:clamp(11px,1.87vh,20px)}}
+.ref-code b{color:var(--npuls-blauw)}
+.ref-cap{font-size:clamp(11px,.95vw,16px);opacity:.7;margin-top:.5em;line-height:1.35}
+@media (min-aspect-ratio:16/9){.ref-cap{font-size:clamp(11px,1.69vh,16px)}}
+.ref-shot{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.14);border:1px solid rgba(0,0,0,.08);background:var(--npuls-wit)}
+.ref-tegels .card{padding:clamp(10px,1.6vh,20px) clamp(14px,1.4vw,24px)}
+@media (min-aspect-ratio:16/9){.ref-tegels .card{padding:clamp(10px,1.6vh,20px) clamp(14px,2.49vh,24px)}}.ref-tegels .card h3{font-size:clamp(16px,1.5vw,26px);margin:0 0 .3em}
+@media (min-aspect-ratio:16/9){.ref-tegels .card h3{font-size:clamp(16px,2.67vh,26px)}}.ref-tegels .card p{font-size:clamp(13px,1.15vw,20px);margin:0}
+@media (min-aspect-ratio:16/9){.ref-tegels .card p{font-size:clamp(13px,2.04vh,20px)}}
+.ref-notitie-klein{margin-top:auto;padding:clamp(8px,.9vw,16px) clamp(14px,1.5vw,26px)}
+@media (min-aspect-ratio:16/9){.ref-notitie-klein{padding:clamp(8px,1.60vh,16px) clamp(14px,2.67vh,26px)}}.ref-notitie-klein p{font-size:clamp(13px,1.2vw,22px)}
+@media (min-aspect-ratio:16/9){.ref-notitie-klein p{font-size:clamp(13px,2.13vh,22px)}}
+.lay-titel .lede{max-width:62ch}
+.split .ref-shot:not(.pve){max-height:54vh;width:auto;max-width:100%}
+.lay-eind .cc{bottom:clamp(64px,9vh,104px)}
+.ref-shot.pve{max-height:min(31vh,330px);width:auto;max-width:100%;margin:0 auto}
+.ref-duo{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(10px,1.2vw,20px);align-items:start}
+@media (min-aspect-ratio:16/9){.ref-duo{gap:clamp(10px,2.13vh,20px)}}
+.ref-prodkol{display:flex;flex-direction:column;gap:clamp(12px,2vh,24px)}
+.ref-link{display:flex;align-items:center;gap:clamp(12px,1.2vw,20px);background:var(--npuls-wit);border-radius:16px;padding:clamp(8px,.9vw,14px)}
+@media (min-aspect-ratio:16/9){.ref-link{gap:clamp(12px,2.13vh,20px);padding:clamp(8px,1.60vh,14px)}}
+.ref-link img{width:clamp(72px,min(7vw,13vh),140px);height:auto;flex:none}
+@media (min-aspect-ratio:16/9){.ref-link img{width:clamp(72px,min(12.44vh,13vh),140px)}}
+.ref-link span{font-size:clamp(12px,1.05vw,18px);font-weight:600;line-height:1.35;word-break:break-word}
+@media (min-aspect-ratio:16/9){.ref-link span{font-size:clamp(12px,1.87vh,18px)}}
+.ref-link small{display:block;font-weight:400;opacity:.7}
+.ref-voet.qr{display:flex;align-items:center;gap:1.2em;opacity:1}
+.ref-voet.qr img{width:clamp(96px,8.5vw,160px);height:auto;border-radius:8px}
+@media (min-aspect-ratio:16/9){.ref-voet.qr img{width:clamp(96px,15.11vh,160px)}}
+.split.ref-5050{grid-template-columns:1fr 1fr}
+.ref-tl .tl-rij{height:clamp(50px,8vh,92px)}
+.ref-tl .tl-rij>b{font-size:clamp(14px,1.35vw,24px)}
+@media (min-aspect-ratio:16/9){.ref-tl .tl-rij>b{font-size:clamp(14px,2.40vh,24px)}}
+.ref-tl .tl-as span{font-size:clamp(11px,1vw,16px)}
+@media (min-aspect-ratio:16/9){.ref-tl .tl-as span{font-size:clamp(11px,1.78vh,16px)}}
+.ref-tl .tl-balk{font-size:clamp(11px,1vw,17px)}
+@media (min-aspect-ratio:16/9){.ref-tl .tl-balk{font-size:clamp(11px,1.78vh,17px)}}
+.split.ref-4060{grid-template-columns:.8fr 1.2fr}
+.ref-lost{margin-top:0;padding-block:clamp(8px,1.2vh,16px)}
+.ref-lost em{font-style:normal;font-weight:600;color:var(--npuls-blauw)}
 </style>
 </head>
 <body>
@@ -613,7 +771,7 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
   <div class="deco bogen"></div>
   <div class="body">
     <h1>Wie heeft jouw data in handen?</h1>
-    <p class="lede">De keten van de DUO-bestanden, van registratieoverzicht tot dashboard</p>
+    <p class="lede">De keten van de DUO-bestanden voor studiesucces,<br>van registratieoverzicht tot dashboard</p>
     <div class="meta"><p>CEDA-workshop · Themadag digitale autonomie in het mbo</p><p>15 december 2026 · Woerden</p></div>
   </div>
 </section>
@@ -627,64 +785,100 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
 <section class="slide s-lgeel">
   <div class="slide-head">
     <span class="kicker">Doel en agenda · 40 min</span>
-    <h2>Vandaag: <span class="hl">één keten, vijf kaarten</span></h2>
-    <p class="sub">Uitkomst: per tafel een ingevulde ketenkaart, en zicht op welke CEDA-bouwsteen helpt waar de keten kwetsbaar is.</p>
+    <h2>Vandaag: één keten, <span class="hl">één kaart per tafel</span></h2>
+    <p class="sub">Uitkomst: per tafel een ingevulde ketenkaart met de drie kwetsbaarste plekken, en zicht op welke CEDA-bouwsteen daar helpt.</p>
   </div>
   <div class="body">
     <table class="agenda">
-      <thead><tr><th style="width:10%">Tijd</th><th>Onderdeel</th><th style="width:22%">Werkvorm</th><th style="width:9%">Duur</th></tr></thead>
+      <thead><tr><th style="width:10%">Tijd</th><th>Onderdeel</th><th style="width:24%">Werkvorm</th></tr></thead>
       <tbody>
-        <tr><td><i class="swatch" style="background:var(--npuls-roze)"></i>&nbsp; 0–5</td><td><strong>CEDA</strong> en de DUO-bestanden</td><td>plenair</td><td>5 min</td></tr>
-        <tr><td><i class="swatch" style="background:var(--npuls-groen)"></i>&nbsp; 5–10</td><td><strong>De keten</strong> van RO tot dashboard, en het canvas</td><td>plenair</td><td>5 min</td></tr>
-        <tr><td><i class="swatch" style="background:var(--npuls-oranje)"></i>&nbsp; 10–25</td><td><strong>Canvas invullen</strong></td><td>tafelgroepen van 5</td><td>15 min</td></tr>
-        <tr><td><i class="swatch" style="background:var(--npuls-blauw)"></i>&nbsp; 25–35</td><td><strong>CEDA-producten</strong> in de keten</td><td>plenair</td><td>10 min</td></tr>
-        <tr><td><i class="swatch" style="background:var(--npuls-geel)"></i>&nbsp; 35–40</td><td><strong>Afsluiten</strong></td><td>plenair</td><td>5 min</td></tr>
+        <tr><td><i class="swatch" style="background:var(--npuls-roze)"></i>&nbsp; 0–6</td><td><strong>Wie is CEDA</strong>, en het probleem</td><td>plenair</td></tr>
+        <tr><td><i class="swatch" style="background:var(--npuls-groen)"></i>&nbsp; 6–10</td><td><strong>De keten</strong> van RO tot dashboard, en het canvas</td><td>plenair</td></tr>
+        <tr><td><i class="swatch" style="background:var(--npuls-oranje)"></i>&nbsp; 10–25</td><td><strong>Canvas invullen</strong></td><td>tafelgroepen van 5</td></tr>
+        <tr><td><i class="swatch" style="background:var(--npuls-blauw)"></i>&nbsp; 25–36</td><td><strong>Wat CEDA bouwt</strong> voor de keten</td><td>plenair</td></tr>
+        <tr><td><i class="swatch" style="background:var(--npuls-geel)"></i>&nbsp; 36–40</td><td><strong>Afsluiten</strong></td><td>plenair</td></tr>
       </tbody>
     </table>
   </div>
 </section>
 
-<!-- ========== 3. CEDA ==========
-  Notities: CEDA is een team binnen Npuls. Bron: README sectorale-informatievoorziening ("Wat we doen", "Hoe de tools met
-  gegevens omgaan"). Cijfers zijn indicatief, geen officiële cijfers van DUO of de Inspectie.
+<!-- ========== 3. WIE IS CEDA (vaste tekst, hier aan het begin) ==========
+  Notities: vaste CEDA-slide, tekst niet aanpassen. Eerst voorstellen; wat we voor de DUO-bestanden doen komt in deel 3.
 -->
-<section class="slide s-lblauw" data-deel="CEDA">
-  <div class="deco bogen"></div>
-  <div class="slide-head">
-    <span class="kicker">CEDA · 5 min</span>
-    <h2>CEDA maakt de DUO-bestanden <span class="hl">bruikbaar</span></h2>
-  </div>
+<section class="slide s-wit lay-partner" data-deel="Aanleiding">
+  <div class="partner-paneel"><img class="npuls-logo groot" src="npuls/vormen/npuls-logo.svg" alt="Npuls"></div>
   <div class="body">
-    <div class="grid g3">
-      <div class="card"><div class="ico blauw"><i class="fa-solid fa-code"></i></div><h3>Open source tools</h3><p>Lezen de DUO-bestanden in en maken er cijfers over studiesucces en bekostiging van.</p></div>
-      <div class="card"><div class="ico groen"><i class="fa-solid fa-ruler-combined"></i></div><h3>Vaste definities</h3><p>Gedocumenteerd, dus cijfers zijn te vergelijken tussen instellingen.</p></div>
-      <div class="card"><div class="ico oranje"><i class="fa-solid fa-laptop"></i></div><h3>Op je eigen computer</h3><p>Er gaan geen gegevens naar CEDA of naar een server.</p></div>
-    </div>
+    <p class="label" style="color:var(--npuls-oranje)">Wie is CEDA · 6 min</p>
+    <h2 style="color:var(--npuls-blauw);margin-top:.4em;max-width:16ch">Centre of Educational Data Analytics</h2>
+    <p class="lede" style="margin-top:.8em">Eén team binnen Npuls. Van ruwe data tot AI-toepassing, open source.</p>
+    <ul class="ceda-punten">
+      <li><span class="stip" style="background:var(--npuls-blauw)"></span>Data, analytics en generatieve AI in één keten</li>
+      <li><span class="stip" style="background:var(--npuls-oranje)"></span>Altijd in co-creatie met mbo, hbo en wo</li>
+      <li><span class="stip" style="background:var(--npuls-groen)"></span>Open source, voor elke instelling</li>
+    </ul>
   </div>
 </section>
 
-<!-- ========== 4. HET PROBLEEM ==========
-  Notities: bron: README en docs/duo-bestanden.md. Daarom is de keten in het mbo langer dan in hbo/wo: eerst RO's
-  opvragen, bewaren en stapelen.
+<!-- ========== 4. DIT KRIJG JE VAN DUO ==========
+  Notities: bron bestanden: docs/duo-bestanden.md in sectorale-informatievoorziening (DUO-namen, inhoud, periode). RO en
+  TBG-i: studiesucces en bekostiging; Afslag registerlevering IP (bestandsnaam GRONDSLAG_IP_MBO): alleen bekostiging, gelezen
+  door mbo-bekostiging-bestanden. Bron RO-regels: data/01-raw/demo/h15/RO_27DV_20240731_20260324.csv in
+  mbo-bekostiging-bestanden (verzonnen data; BSN1 is geen echt nummer). Opbouw van het RO (VLP, PER, ISG, ISP, BPV, DIP,
+  sluitrecord SLR): bijlage A.2 van de presentatie "MBO en HO: wat is er mogelijk met de bekostigingsbestanden?". Pagina uit
+  het PvE: bestandsbeschrijving_beknopt.pdf in mbo-bekostiging-bestanden (uittreksel van PvE mbo-instellingen versie 4.9).
+  "19 versies sinds 2019": docs/richting.md in sectorale-informatievoorziening, geteld bij versie 4.8.3.
 -->
-<section class="slide s-wit" data-deel="CEDA">
+<section class="slide s-wit" data-deel="Aanleiding">
+  <div class="slide-head">
+    <span class="kicker">Dit krijg je van DUO</span>
+    <h2>DUO-bestanden voor <span class="hl">studiesucces en bekostiging</span></h2>
+  </div>
+  <div class="body">
+    <div class="grid g3 ref-tegels">
+      <div class="card"><h3>Registratieoverzicht (RO)</h3><p>Alle inschrijvingen en diploma's. Maximaal 2 jaar per bestand.</p></div>
+      <div class="card"><h3>TBG-i</h3><p>Telt een inschrijving of diploma mee voor de bekostiging?</p></div>
+      <div class="card"><h3>Afslag registerlevering IP</h3><p>Je gegevens zoals DUO ze gebruikt voor eigen cijfers. Peildatum 1 oktober.</p></div>
+    </div>
+    <div class="split ref-4060" style="grid-template-columns:1.6fr 1fr;align-items:start;margin-top:clamp(10px,2vh,28px);margin-bottom:clamp(12px,2.5vh,28px)">
+      <div>
+        <pre class="ref-code"><b>VLP</b>|27DV|2024-07-31|2026-03-24|2026-03-25
+<b>PER</b>|BSN1||1987-11-23|V
+<b>ISG</b>|BSN1||C3|2023-01-30|2025-01-29|2025-01-16|08
+<b>ISP</b>|BSN1||C3|2023-01-30|25655|BBL||J||100A501|101X591||
+<b>BPV</b>|BSN1||C3|C1|2023-01-07|2023-02-01|2025-01-29|…
+<b>DIP</b>|BSN1||8286771|25655|2025-01-16||J|C3|100A501</pre>
+      </div>
+      <div style="display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,1.2vw,20px)">
+        <img class="ref-shot pve" src="img/pve-ro-pagina.jpg" alt="Pagina 188 uit het PvE mbo-instellingen: tabel met velden van het registratieoverzicht" style="margin:0">
+        <p class="ref-cap" style="margin:0;max-width:9em">Pagina uit het PvE mbo-instellingen</p>
+      </div>
+    </div>
+    <div class="notitie ref-notitie-klein"><p><strong>Codes zonder uitleg.</strong> De uitleg staat in het PvE: 229 pagina's, 19 versies sinds 2019.</p></div>
+  </div>
+</section>
+
+<!-- ========== 5. HET PROBLEEM ==========
+  Notities: stapelen: docs/duo-bestanden.md, README staat-van-onderwijsinstelling-mbo en src/staat_mbo/definities.py.
+  Achtergrond, niet op de slide: het diplomaresultaat telt diploma's uit het jaartijdvak of de vijf jaar ervoor; bij het
+  startersresultaat is een student nieuw als hij op geen van de zes voorgaande 1 oktobers ingeschreven was. Met minder dan
+  zes jaar historie meldt Staat MBO dat die cijfers onvolledig zijn; de README raadt 5 RO's aan (ongeveer 10 jaar). Noem geen
+  vast aantal RO's. Niet lang bij stilstaan: door naar de keten.
+-->
+<section class="slide s-lblauw" data-deel="Aanleiding">
   <div class="slide-head">
     <span class="kicker">Het probleem</span>
     <h2>Gemaakt voor DUO, <span class="hl">niet voor analyse</span></h2>
   </div>
   <div class="body">
-    <div class="split">
-      <ul class="ticks">
-        <li><i class="fa-solid fa-circle"></i><span>Elke instelling leert de bestanden apart lezen, met eigen definities.</span></li>
-        <li><i class="fa-solid fa-circle"></i><span>Het mbo heeft geen studentenbestand zoals 1cijferHO in hbo en wo.</span></li>
-        <li><i class="fa-solid fa-circle"></i><span>Eén registratieoverzicht beslaat maximaal 2 jaar; studiesucces vraagt er 3 (6 jaar).</span></li>
-      </ul>
-      <img class="illu" src="npuls/illustraties/administratie.svg" alt="">
+    <div class="grid g2">
+      <div class="card"><div class="ico geel"><i class="fa-solid fa-building-columns"></i></div><h3>Elke instelling apart</h3><p>Iedereen leert de bestanden zelf lezen, met eigen definities.</p></div>
+      <div class="card"><div class="ico oranje"><i class="fa-solid fa-layer-group"></i></div><h3>Stapelen</h3><p>Studiesucces kijkt verder terug dan 2 jaar. Iemand moet RO's bewaren en aan elkaar plakken.</p></div>
     </div>
+    <div class="notitie"><p>Hbo en wo krijgen met <strong>1cijferHO</strong> de hele historie in één bestand. Het mbo niet.</p></div>
   </div>
 </section>
 
-<!-- ========== 5. SCHEIDER DEEL 1 ==========
+<!-- ========== 6. SCHEIDER DEEL 1 ==========
   Notities: patroon ref-a-scheider. Iedere tafel vult dezelfde keten in, voor de eigen instelling; zo zijn de kaarten te vergelijken.
 -->
 <section class="slide s-groen" data-deel="Keten">
@@ -700,25 +894,26 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
   </div>
 </section>
 
-<!-- ========== 6. ZES SCHAKELS ==========
-  Notities: bron: README (informatiestroom mbo: RO en TBG-i via inschrijvingshistorie, decoderen, controleren, RO's stapelen,
-  naar Staat van de Onderwijsinstelling MBO) en docs/duo-bestanden.md (RO via Mijn DUO, klaar de volgende werkdag; TBG-i
-  drie weken beschikbaar). Indicatoren uit de Regeling studiesucces mbo. "Gebruik: opleiding en bestuur" is afgeleid.
+<!-- ========== 7. ZES SCHAKELS ==========
+  Notities: bron: README sectorale-informatievoorziening (informatiestroom mbo: RO en TBG-i via inschrijvingshistorie,
+  decoderen, controleren, RO's stapelen, naar Staat van de Onderwijsinstelling MBO) en docs/duo-bestanden.md (RO via Mijn
+  DUO, klaar de volgende werkdag; TBG-i drie weken beschikbaar). De drie indicatoren komen uit de Regeling studiesucces mbo
+  (README staat-van-onderwijsinstelling-mbo). "Gebruik: opleiding en bestuur" is afgeleid.
 -->
 <section class="slide s-wit" data-deel="Keten">
   <div class="slide-head">
-    <span class="kicker">Keten · 5 min</span>
+    <span class="kicker">Keten · 4 min</span>
     <h2>Zes schakels <span class="hl">van RO tot dashboard</span></h2>
   </div>
   <div class="body">
     <div class="chain">
       <div class="node lblauw"><b>Bron</b><span>RO en TBG-i uit Mijn DUO</span></div>
       <div class="hop"><i class="fa-solid fa-arrow-right"></i></div>
-      <div class="node lgeel"><b>Opslag</b><span>3 RO's = 6 jaar</span></div>
+      <div class="node lgeel"><b>Opslag</b><span>Meerdere RO's, jaren terug</span></div>
       <div class="hop"><i class="fa-solid fa-arrow-right"></i></div>
       <div class="node lgroen"><b>Bewerking</b><span>Inlezen, decoderen, controleren, stapelen</span></div>
       <div class="hop"><i class="fa-solid fa-arrow-right"></i></div>
-      <div class="node lblauw"><b>Analyse</b><span>Diploma- en startersresultaat</span></div>
+      <div class="node lblauw"><b>Analyse</b><span>Jaar-, diploma- en startersresultaat</span></div>
       <div class="hop"><i class="fa-solid fa-arrow-right"></i></div>
       <div class="node lgeel"><b>Presentatie</b><span>Dashboard</span></div>
       <div class="hop"><i class="fa-solid fa-arrow-right"></i></div>
@@ -728,35 +923,37 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
   </div>
 </section>
 
-<!-- ========== 7. HET CANVAS ==========
-  Notities: canvas op A3: zes schakels (kolommen), twee rijen (data, kennis). De drie soorten afhankelijkheid komen
-  uit de leerdoelen. Geen stickers: de impact bij uitval laat zien waar de keten kwetsbaar is.
+<!-- ========== 8. HET CANVAS ==========
+  Notities: canvas op A3: zes schakels (kolommen), twee rijen (data, kennis). Per vakje: wie, en wat er misgaat als die
+  wegvalt. De drie voorbeelden vervangen de inschatting in dagen: wat uitval kost hangt niet af van de tijd, maar van wat
+  er misgaat. Eén persoon: vaak komt het cijfer niet meer, of kan niemand het uitleggen. Een leverancier of gesloten tool:
+  vaak kan niemand het uitleggen, of kun je alleen weg door opnieuw te beginnen.
 -->
 <section class="slide s-lgroen" data-deel="Keten">
   <div class="slide-head">
     <span class="kicker">Het canvas</span>
-    <h2>Per schakel: wie heeft <span class="hl">data en kennis</span>?</h2>
+    <h2>Wie heeft het in handen, en <span class="hl">wat als die wegvalt</span>?</h2>
   </div>
   <div class="body">
-    <div class="split">
+    <div class="split ref-5050">
       <div class="steps">
-        <div class="step"><span class="num" style="background:var(--npuls-blauw);color:var(--npuls-wit)">1</span><div><div class="step-t">Wie beheert het?</div><p>Per schakel voor data en kennis.</p></div></div>
-        <div class="step"><span class="num" style="background:var(--npuls-oranje)">2</span><div><div class="step-t">Wat kost uitval?</div><p>Een dag, een week of een maand.</p></div></div>
+        <div class="step"><span class="num" style="background:var(--npuls-blauw);color:var(--npuls-wit)">1</span><div><div class="step-t">Wie beheert het?</div><p>Een team, een leverancier of één persoon. Voor data en voor kennis.</p></div></div>
+        <div class="step"><span class="num" style="background:var(--npuls-oranje)">2</span><div><div class="step-t">Wat gebeurt er als die wegvalt?</div><p>Schrijf het gevolg erbij.</p></div></div>
       </div>
       <div class="card">
         <div class="ico oranje"><i class="fa-solid fa-link-slash"></i></div>
-        <h3>Drie manieren om vast te zitten</h3>
+        <h3>Wat kan er misgaan?</h3>
         <ul class="lijst">
-          <li>Een leverancier</li>
-          <li>Eén persoon</li>
-          <li>Een gesloten formaat of tool</li>
+          <li>Het cijfer komt niet meer.</li>
+          <li>Het cijfer komt wel, maar niemand kan het uitleggen.</li>
+          <li>Overstappen kan alleen door opnieuw te beginnen.</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== 8. SCHEIDER DEEL 2 ==========
+<!-- ========== 9. SCHEIDER DEEL 2 ==========
   Notities: patroon ref-a-scheider. Mensen van dezelfde instelling mogen samen aan een tafel; dan wordt de kaart concreter.
   Gemengde tafel: kies samen één instelling.
 -->
@@ -773,29 +970,30 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
   </div>
 </section>
 
-<!-- ========== 9. WERKVORM AAN TAFEL ==========
-  Notities: patroon ref-a-werkvorm. Hulpvragen per rij, afgeleid uit de keten op slide 6. Na 8 minuten: "zit je al bij de
-  bewerking?". De buffer van 5 minuten mag hier in. T = start/pauze, R = reset.
+<!-- ========== 10. WERKVORM AAN TAFEL ==========
+  Notities: patroon ref-a-werkvorm. Hulpvragen per rij, afgeleid uit de keten op slide 7. Na 8 minuten: "zit je al bij de
+  bewerking?". Laatste 2 minuten: drie vakjes omcirkelen, de belofte uit de carrouselpitch. De buffer van 5 minuten mag
+  hier in. T = start/pauze, R = reset.
 -->
 <section class="slide s-lgeel" data-deel="Aan tafel">
   <div class="headrow">
     <div class="slide-head">
       <span class="kicker">Aan tafel · 15 min</span>
       <h2>Vul het canvas voor <span class="hl">jullie RO-keten</span></h2>
-      <p class="sub">Hulpvragen per rij van het canvas.</p>
     </div>
     <div class="timer" data-min="15"><span class="t-display">15:00</span><button data-act="toggle">Start</button><button class="sec" data-act="reset" aria-label="Reset"><i class="fa-solid fa-rotate-left"></i></button></div>
   </div>
   <div class="body">
-    <div class="grid g2">
+    <div class="grid g3">
       <div class="card"><div class="ico blauw"><i class="fa-solid fa-database"></i></div><h3>Data</h3><p>Wie vraagt de registratieoverzichten op, en waar staan ze?</p></div>
       <div class="card"><div class="ico groen"><i class="fa-solid fa-brain"></i></div><h3>Kennis</h3><p>Wie weet hoe het diplomaresultaat wordt berekend?</p></div>
+      <div class="card"><div class="ico oranje"><i class="fa-regular fa-circle"></i></div><h3>Omcirkel</h3><p>Jullie drie kwetsbaarste vakjes.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== 10. SCHEIDER DEEL 3 ==========
-  Notities: patroon ref-a-scheider.
+<!-- ========== 11. SCHEIDER DEEL 3 ==========
+  Notities: patroon ref-a-scheider (s-blauw). Laat 2 of 3 tafels kort hun omcirkelde vakjes noemen.
 -->
 <section class="slide s-blauw" data-deel="Oplossingen">
   <div class="body">
@@ -803,17 +1001,40 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
       <div>
         <span class="kicker">Deel 3</span>
         <h1 style="max-width:13ch">Waar helpt open source in de keten?</h1>
-        <p class="lede" style="margin-top:clamp(14px,2vh,24px)">10 minuten: jullie kwetsbaarste schakels naast de CEDA-producten.</p>
+        <p class="lede" style="margin-top:clamp(14px,2vh,24px)">Digitale autonomie betekent ook dat je weet wie jouw cijfers maakt en dat je het zelf kunt overnemen als die wegvalt.</p>
       </div>
       <img class="illu" src="npuls/illustraties/verrekijker.svg" alt="">
     </div>
   </div>
 </section>
 
-<!-- ========== 11. CEDA-PRODUCTEN PER SCHAKEL ==========
-  Notities: bron: README (producten, "Hoe de tools met gegevens omgaan") en docs/duo-bestanden.md. Let op: Staat van de
-  Onderwijsinstelling MBO draait nu op demodata; de volgende stap is toetsen op echte data van één instelling
-  (docs/richting.md). Gebruik is geen CEDA-product: dat blijft van de instelling. Vraag per tafel welke schakel het kwetsbaarst is (uitval van een maand) en leg die naast deze tabel.
+<!-- ========== 12. CEDA MAAKT DE DUO-BESTANDEN BRUIKBAAR ==========
+  Notities: opent deel 3: van de keten naar wat CEDA bouwt. Bron: README sectorale-informatievoorziening ("Wat we doen", "Hoe de tools met
+  gegevens omgaan"). Cijfers zijn indicatief, geen officiële cijfers van DUO of de Inspectie.
+-->
+<section class="slide s-lgeel" data-deel="Oplossingen">
+  <div class="deco bogen"></div>
+  <div class="slide-head">
+    <span class="kicker">Wat CEDA doet</span>
+    <h2>CEDA maakt in samenwerking de <span style="white-space:nowrap">DUO-bestanden</span> <span class="hl">bruikbaar</span></h2>
+  </div>
+  <div class="body">
+    <div class="grid g3">
+      <div class="card"><div class="ico blauw"><i class="fa-solid fa-code"></i></div><h3>Open source tools</h3><p>Lezen de DUO-bestanden in en maken er cijfers over studiesucces en bekostiging van.</p></div>
+      <div class="card"><div class="ico groen"><i class="fa-solid fa-ruler-combined"></i></div><h3>Vaste definities</h3><p>Gedocumenteerd, dus cijfers zijn te vergelijken tussen instellingen.</p></div>
+      <div class="card"><div class="ico oranje"><i class="fa-solid fa-laptop"></i></div><h3>Op je eigen computer</h3><p>Er gaan geen gegevens naar CEDA of naar een server.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 13. CEDA-PRODUCTEN PER SCHAKEL ==========
+  Notities: bron: README's van de drie repo's. Bron-schakel: docs/duo-bestanden.md (sectorale-informatievoorziening) geeft
+  per bestand inhoud, periode en waar je het ophaalt; de veldbeschrijvingen per recordtype staan in de documentatie van
+  mbo-bekostiging-bestanden (cedanl.github.io/mbo-bekostiging-bestanden). Opslag: geen enkele tool bewaart de RO's;
+  mbo-bekostiging-bestanden bewaart wel elke verwerkte levering als tabel op de eigen computer. Bewerking: Staat MBO roept
+  mbo-bekostiging-bestanden aan om bestanden in te lezen en te controleren (src/staat_mbo/bron.py). Analyse: het dashboard
+  van mbo-bekostiging-bestanden toont een benadering van jaar- en diplomaresultaat; Staat MBO volgt de regeling. Gebruik is
+  geen CEDA-product: dat blijft van de instelling. Wat elk product oplost staat op de productslides.
 -->
 <section class="slide s-lblauw" data-deel="Oplossingen">
   <div class="slide-head">
@@ -821,43 +1042,123 @@ table.ref-prod td:last-child{color:var(--npuls-blauw);font-weight:600}
     <h2>Voor bijna elke schakel is er <span class="hl">een open bouwsteen</span></h2>
   </div>
   <div class="body">
-    <table class="ref-prod">
-      <thead><tr><th style="width:14%">Schakel</th><th>Wat CEDA levert</th><th style="width:34%">Product</th></tr></thead>
+    <table class="ref-prod" style="font-size:clamp(12px,1.15vw,22px)">
+      <thead><tr><th style="width:13%">Schakel</th><th>Wat CEDA levert</th><th style="width:38%">Product</th></tr></thead>
       <tbody>
-<tr><td><b>Bron</b></td><td>Beschrijving van de DUO-bestanden</td><td>sectorale-informatievoorziening</td></tr>
-<tr><td><b>Opslag</b></td><td>Draait bij de instelling zelf</td><td>alle tools</td></tr>
-<tr><td><b>Bewerking</b></td><td>Inlezen, controleren, RO's stapelen</td><td>Staat van de Onderwijsinstelling MBO, mbo-bekostiging-bestanden</td></tr>
-<tr><td><b>Analyse</b></td><td>Indicatoren studiesucces mbo</td><td>Staat van de Onderwijsinstelling MBO</td></tr>
-<tr><td><b>Presentatie</b></td><td>Dashboard</td><td>Staat van de Onderwijsinstelling MBO</td></tr>
+<tr><td><b>Bron</b></td><td>Welke bestanden, wat erin staat, waar je ze haalt</td><td>sectorale-informatievoorziening</td></tr>
+<tr><td><b>Bron</b></td><td>Elk veld en elke code beschreven</td><td>documentatie mbo-bekostiging-bestanden</td></tr>
+<tr><td><b>Opslag</b></td><td>Geen product: bewaren blijft bij de instelling</td><td>—</td></tr>
+<tr><td><b>Bewerking</b></td><td>Inlezen, decoderen, controleren, stapelen</td><td>mbo-bekostiging-bestanden</td></tr>
+<tr><td><b>Analyse</b></td><td>Jaar-, diploma- en startersresultaat volgens de regeling</td><td>Staat van de Onderwijsinstelling MBO</td></tr>
+<tr><td><b>Presentatie</b></td><td>Dashboards voor studiesucces en bekostiging</td><td>Staat MBO, mbo-bekostiging-bestanden</td></tr>
 <tr><td><b>Kennis</b></td><td>Open code, documentatie, demodata</td><td>github.com/cedanl</td></tr>
-      </tbody>
+</tbody>
     </table>
   </div>
 </section>
 
-<!-- ========== 12. AFSLUITEN ==========
-  Notities: bron: README (demodata, contact), workshopbeschrijving (opbrengst, handout met QR-code). Zoeken we een eerste
-  instelling om Staat van de Onderwijsinstelling MBO op echte data te toetsen: vraag het hier (docs/richting.md).
+<!-- ========== 14. PRODUCT: DUO-BESTANDEN BESCHREVEN ==========
+  Notities: bron: docs/duo-bestanden.md en cedanl.github.io/mbo-bekostiging-bestanden/recordtypes/isg/ (screenshots
+  9 december 2026). Vertel: wie de RO voor het eerst opent, hoeft niet in het PvE te zoeken. De QR-code gaat naar het
+  overzicht; daar staan de links naar de details.
 -->
-<section class="slide s-lgroen" data-deel="Afsluiten">
+<section class="slide s-wit" data-deel="Oplossingen">
+  <div class="slide-head">
+    <span class="kicker">Bron</span>
+    <h2>De DUO-bestanden, <span class="hl">beschreven</span></h2>
+  </div>
+  <div class="body">
+    <div class="split ref-4060">
+      <div class="ref-prodkol">
+        <ul class="ticks">
+          <li><i class="fa-solid fa-circle"></i><span><strong>Overzicht:</strong> wat er in elk bestand staat en waar je het ophaalt.</span></li>
+          <li><i class="fa-solid fa-circle"></i><span><strong>Detail:</strong> elk veld en elke code van RO, TBG-i en GRONDSLAG IP.</span></li>
+        </ul>
+        <div class="notitie ref-lost"><p><strong>Lost op:</strong> je hoeft niet in het PvE te zoeken wat een veld betekent.</p></div>
+        <div class="ref-link"><img src="img/qr-duo-bestanden.svg" alt="QR-code naar de beschrijving van de DUO-bestanden"><span>github.com/cedanl/<br>sectorale-informatievoorziening<small>docs/duo-bestanden.md</small></span></div>
+      </div>
+      <div class="ref-duo">
+        <div><img class="ref-shot" src="img/duo-bestanden-overzicht.jpg" alt="Schermafbeelding: overzicht van het registratieoverzicht en de TBG-i"><p class="ref-cap">Overzicht per bestand</p></div>
+        <div><img class="ref-shot" src="img/duo-bestanden-velden.jpg" alt="Schermafbeelding: velden van het ISG-record met formaat en definitie"><p class="ref-cap">Velden per record</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 15. PRODUCT: MBO-BEKOSTIGING-BESTANDEN ==========
+  Notities: bron: README mbo-bekostiging-bestanden. Screenshot: de app gedraaid met de demodata uit de repo (9 december
+  2026); de getallen zijn verzonnen. Draait lokaal, niet gehost. Persoonsgegevens worden standaard gepseudonimiseerd.
+  Staat MBO gebruikt deze tool onder de motorkap.
+-->
+<section class="slide s-lgroen" data-deel="Oplossingen">
+  <div class="slide-head">
+    <span class="kicker">Bewerking · Presentatie</span>
+    <h2>mbo-bekostiging-bestanden <span class="hl">maakt de ruwe bestanden werkbaar</span></h2>
+  </div>
+  <div class="body">
+    <div class="split ref-4060">
+      <div class="ref-prodkol">
+        <ul class="ticks">
+          <li><i class="fa-solid fa-circle"></i><span>Leest RO, TBG-i en GRONDSLAG IP in, vertaalt codes en controleert elk bestand.</span></li>
+          <li><i class="fa-solid fa-circle"></i><span>Stapelt de leveringen tot één datamodel, met een dashboard erbij.</span></li>
+        </ul>
+        <div class="notitie ref-lost"><p><strong>Lost op:</strong> het inlezen hangt niet meer af van één collega of een gesloten tool.</p></div>
+        <div class="ref-link"><img src="img/qr-mbo-bekostiging-bestanden.svg" alt="QR-code naar mbo-bekostiging-bestanden"><span>github.com/cedanl/<br>mbo-bekostiging-bestanden</span></div>
+      </div>
+      <div><img class="ref-shot" src="img/mbo-bekostiging-dashboard.jpg" alt="Schermafbeelding: dashboard van mbo-bekostiging-bestanden, tab Bekostiging, met demodata"><p class="ref-cap">Dashboard, tab Bekostiging (demodata)</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 16. PRODUCT: STAAT VAN DE ONDERWIJSINSTELLING MBO ==========
+  Notities: bron: README staat-van-onderwijsinstelling-mbo. Het product is in ontwikkeling; we werken eraan met instellingen. Screenshot: docs/vergelijking-ho-mbo/screenshots/
+  MBO_dashboard_studiesucces.png in de repo, demodata. Installeren met uv, starten met smbo dashboard; bestanden blijven op
+  de eigen computer.
+-->
+<section class="slide s-lblauw" data-deel="Oplossingen">
+  <div class="slide-head">
+    <span class="kicker">Analyse · Presentatie</span>
+    <h2>Staat van de Onderwijsinstelling MBO <span class="hl">rekent studiesucces na</span></h2>
+  </div>
+  <div class="body">
+    <div class="split ref-4060">
+      <div class="ref-prodkol">
+        <ul class="ticks">
+          <li><i class="fa-solid fa-circle"></i><span>Jaar-, diploma- en startersresultaat volgens de Regeling studiesucces mbo.</span></li>
+          <li><i class="fa-solid fa-circle"></i><span>Cohorten en loopbanen: wie stapelt, wisselt of uitvalt.</span></li>
+          <li><i class="fa-solid fa-circle"></i><span>Indicatief, geen oordeel. Work in progress.</span></li>
+        </ul>
+        <div class="notitie ref-lost"><p><strong>Lost op:</strong> je kunt narekenen hoe elk cijfer ontstaat.</p></div>
+        <div class="ref-link"><img src="img/qr-staat-mbo.svg" alt="QR-code naar Staat van de Onderwijsinstelling MBO"><span>github.com/cedanl/<br>staat-van-onderwijsinstelling-mbo</span></div>
+      </div>
+      <div><img class="ref-shot" src="img/staat-mbo-studiesucces.jpg" alt="Schermafbeelding: pagina Studiesucces met jaarresultaat, diplomaresultaat en startersresultaat, demodata"><p class="ref-cap">Pagina Studiesucces (demodata)</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 17. AFSLUITEN ==========
+  Notities: bron: README (demodata, contact), workshopbeschrijving (opbrengst, handout met QR-code). De QR-code gaat naar de
+  projectpagina met alle producten.
+-->
+<section class="slide s-lgeel" data-deel="Afsluiten">
   <div class="deco bogen"></div>
   <div class="slide-head">
-    <span class="kicker">Afsluiten · 5 min</span>
+    <span class="kicker">Afsluiten · 4 min</span>
     <h2>Je kaart is <span class="hl">het begin</span></h2>
   </div>
   <div class="body">
     <div class="grid g3">
       <div class="card"><div class="ico blauw"><i class="fa-solid fa-play"></i></div><h3>Probeer het</h3><p>Elke tool heeft demodata: je bekijkt hem zonder echte gegevens.</p></div>
-      <div class="card"><div class="ico oranje"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Quickscan</h3><p>Leg je kaart naast de quickscan digitale soevereiniteit.</p></div>
-      <div class="card"><div class="ico geel"><i class="fa-solid fa-camera"></i></div><h3>Sectorbeeld</h3><p>Met toestemming fotograferen we de kaarten; de kwetsbaarste schakels gaan in een verslag voor MBO Digitaal.</p></div>
+      <div class="card"><div class="ico oranje"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Quickscan</h3><p>Leg je kaart bijvoorbeeld naast de quickscan digitale soevereiniteit van Rijn IJssel (ronde 2).</p></div>
+      <div class="card"><div class="ico geel"><i class="fa-solid fa-camera"></i></div><h3>Sectorbeeld</h3><p>Met toestemming fotograferen we de kaarten. Met de kwetsbaarste vakjes gaan we aan de slag.</p></div>
     </div>
-    <p class="ref-voet">github.com/cedanl/sectorale-informatievoorziening · ceda@surf.nl</p>
+    <div class="ref-voet qr"><img src="img/qr-sectorale-informatievoorziening.svg" alt="QR-code naar de projectpagina"><span>github.com/cedanl/sectorale-informatievoorziening · ceda@surf.nl</span></div>
   </div>
 </section>
 
 
 
-<!-- ========== 13. AFSLUITING (template: Einddia) ==========
+<!-- ========== 18. AFSLUITING (template: Einddia) ==========
   Notities: bedank de deelnemers; kaarten blijven op tafel liggen voor de foto.
 -->
 <section class="slide s-roze lay-eind">
